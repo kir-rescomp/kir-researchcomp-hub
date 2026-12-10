@@ -219,6 +219,9 @@ The same options work with `aws s3 cp --recursive`.
 
 To make the destination contain exactly the same files as the source, add `--delete`.
 
+!!! danger "`--delete` removes files"
+    `--delete` removes any file from the destination that does not exist in the source. When downloading, this deletes files from your directory on the cluster, and they may not be recoverable. Always preview the operation with `--dryrun` first.
+
 Upload:
 
 ```py
@@ -231,8 +234,7 @@ Download:
 aws s3 sync s3://my-bucket/MYFOLDER/ ./MYFOLDER/ --delete
 ```
 
-!!! danger "`--delete` removes files"
-    `--delete` removes any file from the destination that does not exist in the source. When downloading, this deletes files from your directory on the cluster, and they may not be recoverable. Always preview the operation with `--dryrun` first.
+
 
 `--dryrun` lists the operations that would be performed without transferring or deleting anything:
 
