@@ -102,6 +102,28 @@ title: Home
     <div class="kp-body">
       <ul class="kp-topics">
         <li>What is Slurm and Slurm variables</li>
+        <li>How to check job efficiency</li>
+        <li>Slurm job arrays</li>
+        <li>Notes on Job Priority</li>
+      </ul>
+    </div>
+    <div class="kp-footer">
+      <div class="kp-footer-label"></div>
+      <div class="kp-footer-val"></div>
+    </div>
+  </a>
+
+  <a href="./gpu-computing/using_gpus/" class="kp-card kp-ep5">
+    <div class="kp-header">
+      <div class="kp-num">05</div>
+      <div class="kp-meta">
+        <div class="kp-label">GPU Computing</div>
+        <p class="kp-title">Introduction to GPU Computing (BMRC and external)</p>
+      </div>
+    </div>
+    <div class="kp-body">
+      <ul class="kp-topics">
+        <li>What is Slurm and Slurm variables</li>
         <li>Using GPUs via Slurm</li>
         <li>Slurm job arrays</li>
       </ul>
@@ -112,9 +134,9 @@ title: Home
     </div>
   </a>
 
-  <a href="./interactive-computing/openondemand/" class="kp-card kp-ep5">
+  <a href="./interactive-computing/openondemand/" class="kp-card kp-ep6">
     <div class="kp-header">
-      <div class="kp-num">05</div>
+      <div class="kp-num">06</div>
       <div class="kp-meta">
         <div class="kp-label">Interactive Computing</div>
         <p class="kp-title">Interactive HPC with OnDemand and <code>srun</code></p>
@@ -132,9 +154,9 @@ title: Home
     </div>
   </a>
 
-  <a href="./data-transfer/cli_transfer" class="kp-card kp-ep6">
+  <a href="./data-transfer/cli_transfer" class="kp-card kp-ep7">
     <div class="kp-header">
-      <div class="kp-num">06</div>
+      <div class="kp-num">07</div>
       <div class="kp-meta">
         <div class="kp-label">Data Transfer</div>
         <p class="kp-title">How to transfer data to/from BMRC filesystem</p>
@@ -153,9 +175,9 @@ title: Home
     </div>
   </a>
 
-  <a href="./parallel-computing/scaling_limits/" class="kp-card kp-ep7">
+  <a href="./parallel-computing/scaling_limits/" class="kp-card kp-ep8">
     <div class="kp-header">
-      <div class="kp-num">07</div>
+      <div class="kp-num">08</div>
       <div class="kp-meta">
         <div class="kp-label">Parallel Computing</div>
         <p class="kp-title">Parallel Speedup and Scaling</p>
@@ -172,9 +194,9 @@ title: Home
     </div>
   </a>
 
-  <a href="./status" class="kp-card kp-ep8">
+  <a href="./status" class="kp-card kp-ep9">
     <div class="kp-header">
-      <div class="kp-num">08</div>
+      <div class="kp-num">09</div>
       <div class="kp-meta">
         <div class="kp-label">Service Status</div>
         <p class="kp-title">BMRC Cluster/Data service status</p>
