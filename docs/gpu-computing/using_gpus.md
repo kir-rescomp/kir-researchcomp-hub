@@ -70,7 +70,7 @@ GPU resources are available through the following Slurm partitions:
 | `gpu_rtx8000_48gb` | 12 | 48 | 60 | 7 | 185 |
 | `gpu_a100_40gb` | 16 | 40 | 60 | 7 | 90 |
 | `gpu_a100_80gb` | 24 | 80 | 60 | 11 | 120 |
-| ``gpu_gh200_bmrc``| 6  | 144 | 1440| 72| 1TB| 
+| ``gpu_gh200_bmrc``| 20 <sup>nodes=10</sup>  | 144 | 1440| 72| 1TB| 
 | **Interactive partition** | | | | | |
 | `gpu_interactive` | 18 | 24 | 12 | 7 | 80 |
 
