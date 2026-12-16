@@ -128,13 +128,13 @@
 .kir-status__item--down::before { background: #f07f13; }
 
 /* Cards: align bullets with the card edge and fix low-contrast accents */
-.md-typeset .kp-body ul.kp-topics { margin: 0; }
+.md-typeset .kp-body ul.kp-topics { margin: 0 0 0 30px; } /*indent from the card edge */
 .md-typeset .kp-body ul.kp-topics li {
   display: block;
   position: relative;
   margin: 0 !important;
-  padding-left: 0.75rem;
-  line-height: 1.5;
+  padding-left: 10px;
+  line-height: 1.75;
 }
 .md-typeset .kp-body ul.kp-topics li::before { position: absolute; left: 0; top: 0.68em; }
 .md-typeset .kp-body > p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--md-default-fg-color--light); }
