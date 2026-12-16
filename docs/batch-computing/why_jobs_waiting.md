@@ -67,7 +67,7 @@ current form. The request must be corrected and the job resubmitted.
 
 A frequent cause on our cluster is a **GPU job submitted without the correct GPU account**.
 GPU partitions require an appropriate account to be specified, and its absence prevents the
-job from ever being scheduled. ( Refer to [the relevant section on GPU support page](./using_gpus.md#gpu-jobs-require-a-separate-slurm-account))
+job from ever being scheduled. ( Refer to [the relevant section on GPU support page](../gpu-computing/using_gpus.md#gpu-jobs-require-a-separate-slurm-account))
 
 Other causes include requesting more resources (cores, memory, or a walltime) than the
 partition permits. Review the partition's limits and adjust your request accordingly, then
