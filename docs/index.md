@@ -6,7 +6,7 @@ title: Home
 ---
 <div class="kir-hero kir-hero--band">
   <div class="kir-hero__text">
-    <h1>Research Computing Hub</h1>
+    <h1>KIR Research Computing Hub</h1>
     <p>Documentation, training and tools for research computing at the Kennedy Institute of Rheumatology, University of Oxford.</p>
     <div class="kir-hero__actions">
       <a href="./getting-started/account/" class="kir-btn kir-btn--primary">Request a BMRC account</a>
@@ -15,9 +15,9 @@ title: Home
     </div>
     <ul class="kir-hero__links">
       <li><a href="./software/available_modules/">Module catalogue</a></li>
-      <li><a href="./batch-computing/working_with_scheduler/">Slurm script generator</a></li>
+      <li><a href="./batch-computing/working_with_scheduler/">Working with Slurm</a></li>
       <li><a href="./interactive-computing/openondemand/">OnDemand</a></li>
-      <li><a href="./file-system/storage_quota/">Storage quotas</a></li>
+      <li><a href="./gpu-computing/using_gpus">GPU Computings</a></li>
     </ul>
   </div>
   <a href="./status/" class="kir-status" id="kir-hero-status" aria-label="BMRC service status">
