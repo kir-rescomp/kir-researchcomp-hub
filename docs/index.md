@@ -11,6 +11,7 @@ title: Home
     <div class="kir-hero__actions">
       <a href="./getting-started/account/" class="kir-btn kir-btn--primary">Request a BMRC account</a>
       <a href="https://kir-rescomp.github.io/kir-training-home/" class="kir-btn">Training catalogue</a>
+      <a href="./technical_essays/" class="kir-btn">Technical Essays</a>
     </div>
     <ul class="kir-hero__links">
       <li><a href="./software/available_modules/">Module catalogue</a></li>
