@@ -1,0 +1,167 @@
+/* Landing page, version 2: compact hero with live status, tidier cards */
+
+/* Header: logo at a normal size, so every page gains vertical space */
+.md-header__button.md-logo { margin: 0.2rem; padding: 0.2rem; }
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg { height: 2.2rem; margin: 0; }
+
+.kir-hero {
+  --hero-fg: #0f1f47;
+  --hero-muted: #4a5573;
+  --hero-line: rgba(11, 33, 57, 0.16);
+  --hero-panel: #f5f7fb;
+  --hero-btn-bg: #0f1f47;
+  --hero-btn-fg: #ffffff;
+  --hero-ok: #2f8f63;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+  padding: 1.4rem 0 1.8rem;
+  margin-bottom: 0.6rem;
+  color: var(--hero-fg);
+}
+[data-md-color-scheme="slate"] .kir-hero {
+  --hero-fg: #eef1f8;
+  --hero-muted: #b4bdd3;
+  --hero-line: rgba(255, 255, 255, 0.2);
+  --hero-panel: rgba(255, 255, 255, 0.05);
+  --hero-btn-bg: #f2b318;
+  --hero-btn-fg: #0b1a3a;
+  --hero-ok: #62cf9c;
+}
+.kir-hero--band,
+[data-md-color-scheme="slate"] .kir-hero--band {
+  --hero-fg: #ffffff;
+  --hero-muted: #c9d3ea;
+  --hero-line: rgba(255, 255, 255, 0.28);
+  --hero-panel: rgba(255, 255, 255, 0.07);
+  --hero-btn-bg: #f2b318;
+  --hero-btn-fg: #0b1a3a;
+  --hero-ok: #62cf9c;
+  background: #0b2d5b;
+  /* extends the colour to both window edges without causing sideways scroll */
+  border-image: conic-gradient(#0b2d5b 0 0) fill 0 / 0 / 0 100vmax;
+  margin-top: -2.6rem;
+  padding: 2.4rem 0 2rem;
+  margin-bottom: 1.6rem;
+}
+
+.md-typeset .kir-hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.1rem;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--hero-fg);
+}
+.md-typeset .kir-hero h1 .headerlink { display: none; }
+.kir-hero__text > p {
+  margin: 0;
+  max-width: 32rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--hero-muted);
+}
+.kir-hero__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.8rem; }
+.md-typeset .kir-btn {
+  padding: 0.42rem 0.95rem;
+  border: 1px solid var(--hero-line);
+  border-radius: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--hero-fg);
+}
+.md-typeset .kir-btn:hover { border-color: var(--hero-fg); color: var(--hero-fg); }
+.md-typeset .kir-btn--primary,
+.md-typeset .kir-btn--primary:hover {
+  background: var(--hero-btn-bg);
+  border-color: var(--hero-btn-bg);
+  color: var(--hero-btn-fg);
+}
+.md-typeset .kir-btn--primary:hover { filter: brightness(1.12); }
+.md-typeset .kir-hero a:focus-visible { outline: 2px solid #f2b318; outline-offset: 3px; }
+
+.md-typeset .kir-hero ul { display: flex; list-style: none; margin: 0; padding: 0; }
+.md-typeset .kir-hero ul li { margin: 0 !important; }
+.md-typeset .kir-hero ul.kir-hero__links { flex-wrap: wrap; gap: 0.2rem 1.1rem; font-size: 0.74rem; }
+.md-typeset .kir-hero__links a {
+  color: var(--hero-fg);
+  text-decoration: underline;
+  text-decoration-color: var(--hero-line);
+  text-underline-offset: 0.25em;
+}
+.md-typeset .kir-hero__links a:hover { text-decoration-color: currentcolor; }
+
+.md-typeset .kir-status {
+  display: block;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--hero-line);
+  border-radius: 10px;
+  background: var(--hero-panel);
+  color: var(--hero-fg);
+}
+.md-typeset .kir-status:hover { border-color: var(--hero-fg); color: var(--hero-fg); }
+.kir-status__head { display: block; font-size: 0.82rem; font-weight: 600; }
+.md-typeset .kir-hero a.kir-status ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem 0.9rem;
+  margin-top: 0.6rem;
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--hero-muted);
+}
+.kir-status__item { display: flex; gap: 0.4rem; }
+.kir-status__item::before {
+  content: "";
+  flex: none;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-top: 0.26rem;
+  border-radius: 50%;
+  background: #8a93a8;
+}
+.kir-status__item--operational::before { background: var(--hero-ok); }
+.kir-status__item--maintenance::before { background: #f0c742; }
+.kir-status__item--degraded::before,
+.kir-status__item--down::before { background: #f07f13; }
+
+/* Cards: align bullets with the card edge and fix low-contrast accents */
+.md-typeset .kp-body ul.kp-topics { margin: 0 0 0 30px; } /*indent from the card edge */
+.md-typeset .kp-body ul.kp-topics li {
+  display: block;
+  position: relative;
+  margin: 0 !important;
+  padding-left: 10px;
+  line-height: 1.75;
+}
+.md-typeset .kp-body ul.kp-topics li::before { position: absolute; left: 0; top: 0.68em; }
+.md-typeset .kp-body > p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--md-default-fg-color--light); }
+.kp-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.md-typeset .kp-title { margin: 0; }
+.kp-episode-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+[data-md-color-scheme="default"] .kp-ep7 .kp-label { color: #0b6f80; }
+[data-md-color-scheme="default"] .kp-ep8 .kp-num,
+[data-md-color-scheme="default"] .kp-ep8 .kp-label { color: #6b5a00; }
+
+/* Cards 06 to 08 had no dark-mode colours */
+[data-md-color-scheme="slate"] .kp-ep6 .kp-num { background: #2c3338; color: #d5dde2; }
+[data-md-color-scheme="slate"] .kp-ep6 .kp-label { color: #b9c5cc; }
+[data-md-color-scheme="slate"] .kp-ep7 .kp-num { background: #0b3a42; color: #6fd6e4; }
+[data-md-color-scheme="slate"] .kp-ep7 .kp-label { color: #6fd6e4; }
+[data-md-color-scheme="slate"] .kp-ep8 .kp-num { background: #37340a; color: #e2d95c; }
+[data-md-color-scheme="slate"] .kp-ep8 .kp-label { color: #e2d95c; }
+
+@media (max-width: 60em) {
+  /* Let the header title shorten instead of running under the theme toggle */
+  .md-header__title { flex-shrink: 1 !important; min-width: 0; }
+  .md-header__title .md-ellipsis { overflow: hidden !important; text-overflow: ellipsis !important; }
+  .md-typeset .kir-btn { padding: 0.4rem 0.7rem; font-size: 0.7rem; }
+  .kir-hero { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .md-typeset .kir-hero h1 { font-size: 1.6rem; }
+}
+
+/* Zensical underlines links by default; buttons and the status panel opt out */
+.md-typeset a.kir-btn,
+.md-typeset a.kir-status { text-decoration: none; }
