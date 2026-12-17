@@ -9,7 +9,7 @@
     }
   ],
   "services": [
-    {"name": "Login/Head Nodes", "status": "operational"},
+    {"name": "Login/Head Nodes", "status": "maintenance"},
     {"name": "Submitting new HPC jobs", "status": "operational"},
     {"name": "Job running on HPC", "status": "operational"},
     {"name": "CPU/GPU nodes", "status": "operational"},
