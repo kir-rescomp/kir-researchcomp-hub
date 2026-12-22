@@ -137,6 +137,7 @@ extra_javascript:
   - javascripts/link_content_tabs_to_cards.js
   - javascripts/status.js
   - javascripts/status-card.js
+  - javascripts/hero-status.js
   - path: javascripts/katex.js
     defer: true
   - path: javascripts/slurm-generator.js
@@ -175,3 +176,4 @@ extra_css:
   - https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css
   - stylesheets/read_button.css
   - stylesheets/header_weight.css
+  - stylesheets/landing_v2.css

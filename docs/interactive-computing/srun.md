@@ -170,6 +170,7 @@ xargs -I {} scancel {}
 
     Passing `--job-name=interactive` to your `srun` command makes it straightforward to identify
     and bulk-cancel sessions with the `grep` approach above:
+    
     <div class="nord" markdown==1>
     ```py
     srun --job-name=interactive --partition=short --cpus-per-task=4 --mem=16G --time=02:00:00 --pty bash

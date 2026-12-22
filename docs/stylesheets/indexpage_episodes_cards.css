@@ -138,6 +138,8 @@
 .kp-ep7 .kp-label { color: #0da1bb; }
 .kp-ep8 .kp-num { background: #f5f399; color: #d4a522; }
 .kp-ep8 .kp-label { color: #b3b002; }
+.kp-ep9 .kp-num { background: #81d0f5b2; color: #2d4064; }
+.kp-ep9 .kp-label { color: #0792c9; }
 .kp-training .kp-num { background: #fdecd8; color: #7a4808; font-size: 1.2rem; }
 .kp-training .kp-label { color: #7a4808; }
 .kp-techessays .kp-num { background: #53d3f394; color: #7a4808; font-size: 1.2rem; }

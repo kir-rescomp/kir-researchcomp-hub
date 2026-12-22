@@ -3,6 +3,7 @@ nav:
     - file-system
     - software
     - batch-computing
+    - gpu-computing
     - interactive-computing
     - data-transfer
     - parallel-computing

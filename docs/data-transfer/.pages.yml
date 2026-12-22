@@ -4,5 +4,6 @@ nav:
     - aria2.md
     - download_cosmxdata.md
     - rfs.md
+    - aws-s3-transfer.md
   
     

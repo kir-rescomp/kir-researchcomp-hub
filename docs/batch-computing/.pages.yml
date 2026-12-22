@@ -3,8 +3,5 @@ nav:
  - finding_job_efficiency.md
  - why_jobs_waiting.md
  - slurm_job_arrays.md
- - using_gpus.md
- - gh200.md
- - gpu_flashscratch.md
- - national_supercomputers.md
+
 

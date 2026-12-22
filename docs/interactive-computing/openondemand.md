@@ -193,6 +193,12 @@
         instead — Virtual Desktop has a higher resource overhead and should be reserved for work that
         genuinely requires a GUI.
 
+=== "MDV, Napari-SpatialData, Qpath"
+    - These apps can be accessed via <kbd>Interactive Apps</kbd> menu. 
+    <p align="center" style="margin-bottom: -1px;">
+        <img src="../../assets/images/material/interactive-commputing/imaging_apps_ondemand.png" alt="srun" width="250" style="opacity: 0.9;"/>
+    </p>
+
 
 ## Troubleshooting 
 
