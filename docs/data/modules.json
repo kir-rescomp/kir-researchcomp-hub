@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T19:17:53.887614+00:00",
+  "generated": "2026-12-23T13:00:28.373679+00:00",
   "n_packages": 1134,
-  "n_versions": 4729,
+  "n_versions": 4730,
   "eras": [
     "2020b",
     "2022b",
@@ -482,22 +482,15 @@
           "version": "2022.05",
           "full": "Anaconda3/2022.05",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/el8/common/modules/all/Anaconda3/2022.05"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Anaconda3/2022.05"
         },
         {
           "version": "2022.05",
           "full": "Anaconda3/2022.05",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Anaconda3/2022.05"
-        },
-        {
-          "version": "2023.07-2",
-          "full": "Anaconda3/2023.07-2",
-          "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Anaconda3/2023.07-2"
+          "era": "legacy",
+          "path": "/apps/eb/el8/common/modules/all/Anaconda3/2022.05"
         },
         {
           "version": "2023.07-2",
@@ -505,6 +498,13 @@
           "default": false,
           "era": "2022b",
           "path": "/apps/eb/2022b/skylake/modules/all/Anaconda3/2023.07-2"
+        },
+        {
+          "version": "2023.07-2",
+          "full": "Anaconda3/2023.07-2",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Anaconda3/2023.07-2"
         },
         {
           "version": "2024.02-1",
@@ -794,15 +794,15 @@
           "version": "1.68-GCCcore-14.3.0",
           "full": "Archive-Zip/1.68-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/Archive-Zip/1.68-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/Archive-Zip/1.68-GCCcore-14.3.0.lua"
         },
         {
           "version": "1.68-GCCcore-14.3.0",
           "full": "Archive-Zip/1.68-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/Archive-Zip/1.68-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/Archive-Zip/1.68-GCCcore-14.3.0"
         }
       ],
       "n_versions": 5
@@ -1380,15 +1380,15 @@
           "version": "2.40.3-GCCcore-11.2.0",
           "full": "at-spi2-core/2.40.3-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/at-spi2-core/2.40.3-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/at-spi2-core/2.40.3-GCCcore-11.2.0"
         },
         {
           "version": "2.40.3-GCCcore-11.2.0",
           "full": "at-spi2-core/2.40.3-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/at-spi2-core/2.40.3-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/at-spi2-core/2.40.3-GCCcore-11.2.0"
         },
         {
           "version": "2.44.1-GCCcore-11.3.0",
@@ -1608,22 +1608,15 @@
           "version": "2.69-GCCcore-9.3.0",
           "full": "Autoconf/2.69-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Autoconf/2.69-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Autoconf/2.69-GCCcore-9.3.0"
         },
         {
           "version": "2.69-GCCcore-9.3.0",
           "full": "Autoconf/2.69-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Autoconf/2.69-GCCcore-9.3.0"
-        },
-        {
-          "version": "2.69-GCCcore-10.2.0",
-          "full": "Autoconf/2.69-GCCcore-10.2.0",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Autoconf/2.69-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Autoconf/2.69-GCCcore-9.3.0"
         },
         {
           "version": "2.69-GCCcore-10.2.0",
@@ -1631,6 +1624,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/Autoconf/2.69-GCCcore-10.2.0"
+        },
+        {
+          "version": "2.69-GCCcore-10.2.0",
+          "full": "Autoconf/2.69-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Autoconf/2.69-GCCcore-10.2.0"
         },
         {
           "version": "2.69",
@@ -1664,15 +1664,15 @@
           "version": "2.71-GCCcore-12.2.0",
           "full": "Autoconf/2.71-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Autoconf/2.71-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Autoconf/2.71-GCCcore-12.2.0"
         },
         {
           "version": "2.71-GCCcore-12.2.0",
           "full": "Autoconf/2.71-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Autoconf/2.71-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Autoconf/2.71-GCCcore-12.2.0"
         },
         {
           "version": "2.71-GCCcore-12.3.0",
@@ -1784,22 +1784,15 @@
           "version": "1.16.1-GCCcore-9.3.0",
           "full": "Automake/1.16.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Automake/1.16.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Automake/1.16.1-GCCcore-9.3.0"
         },
         {
           "version": "1.16.1-GCCcore-9.3.0",
           "full": "Automake/1.16.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Automake/1.16.1-GCCcore-9.3.0"
-        },
-        {
-          "version": "1.16.2-GCCcore-10.2.0",
-          "full": "Automake/1.16.2-GCCcore-10.2.0",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Automake/1.16.2-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Automake/1.16.1-GCCcore-9.3.0"
         },
         {
           "version": "1.16.2-GCCcore-10.2.0",
@@ -1807,6 +1800,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/Automake/1.16.2-GCCcore-10.2.0"
+        },
+        {
+          "version": "1.16.2-GCCcore-10.2.0",
+          "full": "Automake/1.16.2-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Automake/1.16.2-GCCcore-10.2.0"
         },
         {
           "version": "1.16.3-GCCcore-10.3.0",
@@ -1926,15 +1926,15 @@
           "version": "20180311-GCCcore-9.3.0",
           "full": "Autotools/20180311-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Autotools/20180311-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Autotools/20180311-GCCcore-9.3.0"
         },
         {
           "version": "20180311-GCCcore-9.3.0",
           "full": "Autotools/20180311-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Autotools/20180311-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Autotools/20180311-GCCcore-9.3.0"
         },
         {
           "version": "20200321-GCCcore-10.2.0",
@@ -2612,15 +2612,15 @@
           "version": "1.17-GCC-12.2.0",
           "full": "BCFtools/1.17-GCC-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/BCFtools/1.17-GCC-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/BCFtools/1.17-GCC-12.2.0"
         },
         {
           "version": "1.17-GCC-12.2.0",
           "full": "BCFtools/1.17-GCC-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/BCFtools/1.17-GCC-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/BCFtools/1.17-GCC-12.2.0"
         },
         {
           "version": "1.18-GCC-12.3.0",
@@ -3192,22 +3192,15 @@
           "version": "2.34-GCCcore-9.3.0",
           "full": "binutils/2.34-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.34-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.34-GCCcore-9.3.0"
         },
         {
           "version": "2.34-GCCcore-9.3.0",
           "full": "binutils/2.34-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.34-GCCcore-9.3.0"
-        },
-        {
-          "version": "2.34",
-          "full": "binutils/2.34",
-          "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.34"
+          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.34-GCCcore-9.3.0"
         },
         {
           "version": "2.34",
@@ -3217,11 +3210,11 @@
           "path": "/apps/eb/skylake/modules/all/binutils/2.34"
         },
         {
-          "version": "2.35-GCCcore-10.2.0",
-          "full": "binutils/2.35-GCCcore-10.2.0",
+          "version": "2.34",
+          "full": "binutils/2.34",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.35-GCCcore-10.2.0"
+          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.34"
         },
         {
           "version": "2.35-GCCcore-10.2.0",
@@ -3229,6 +3222,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.35-GCCcore-10.2.0"
+        },
+        {
+          "version": "2.35-GCCcore-10.2.0",
+          "full": "binutils/2.35-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/binutils/2.35-GCCcore-10.2.0"
         },
         {
           "version": "2.35",
@@ -3248,22 +3248,15 @@
           "version": "2.36.1-GCCcore-10.3.0",
           "full": "binutils/2.36.1-GCCcore-10.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.36.1-GCCcore-10.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/binutils/2.36.1-GCCcore-10.3.0"
         },
         {
           "version": "2.36.1-GCCcore-10.3.0",
           "full": "binutils/2.36.1-GCCcore-10.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/binutils/2.36.1-GCCcore-10.3.0"
-        },
-        {
-          "version": "2.36.1",
-          "full": "binutils/2.36.1",
-          "default": false,
           "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.36.1"
+          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.36.1-GCCcore-10.3.0"
         },
         {
           "version": "2.36.1",
@@ -3271,6 +3264,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/skylake/modules/all/binutils/2.36.1"
+        },
+        {
+          "version": "2.36.1",
+          "full": "binutils/2.36.1",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/binutils/2.36.1"
         },
         {
           "version": "2.37-GCCcore-11.2.0",
@@ -3540,7 +3540,7 @@
     },
     {
       "name": "BioPerl",
-      "description": "Bioperl is the product of a community effort to produce Perl code which is useful in biology.  Examples include Sequence objects, Alignment objects and database searching objects.",
+      "description": "Bioperl is the product of a community effort to produce Perl code which is useful in biology.\n Examples include Sequence objects, Alignment objects and database searching objects.",
       "url": "https://bioperl.org/",
       "default": "1.7.8-GCCcore-14.3.0",
       "eras": [
@@ -3611,15 +3611,15 @@
           "version": "1.7.8-GCCcore-14.3.0",
           "full": "BioPerl/1.7.8-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/BioPerl/1.7.8-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/BioPerl/1.7.8-GCCcore-14.3.0.lua"
         },
         {
           "version": "1.7.8-GCCcore-14.3.0",
           "full": "BioPerl/1.7.8-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/BioPerl/1.7.8-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/BioPerl/1.7.8-GCCcore-14.3.0"
         }
       ],
       "n_versions": 10
@@ -3858,22 +3858,22 @@
           "version": "3.5.3-GCCcore-9.3.0",
           "full": "Bison/3.5.3-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.5.3-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.5.3-GCCcore-9.3.0"
         },
         {
           "version": "3.5.3-GCCcore-9.3.0",
           "full": "Bison/3.5.3-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.5.3-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.5.3-GCCcore-9.3.0"
         },
         {
           "version": "3.5.3",
           "full": "Bison/3.5.3",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.5.3"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.5.3"
         },
         {
           "version": "3.5.3",
@@ -3886,15 +3886,8 @@
           "version": "3.5.3",
           "full": "Bison/3.5.3",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.5.3"
-        },
-        {
-          "version": "3.7.1-GCCcore-10.2.0",
-          "full": "Bison/3.7.1-GCCcore-10.2.0",
-          "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.7.1-GCCcore-10.2.0"
+          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.5.3"
         },
         {
           "version": "3.7.1-GCCcore-10.2.0",
@@ -3902,6 +3895,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.7.1-GCCcore-10.2.0"
+        },
+        {
+          "version": "3.7.1-GCCcore-10.2.0",
+          "full": "Bison/3.7.1-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Bison/3.7.1-GCCcore-10.2.0"
         },
         {
           "version": "3.7.1",
@@ -3942,15 +3942,15 @@
           "version": "3.7.6",
           "full": "Bison/3.7.6",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/Bison/3.7.6"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.7.6"
         },
         {
           "version": "3.7.6",
           "full": "Bison/3.7.6",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.7.6"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/Bison/3.7.6"
         },
         {
           "version": "3.8.2-GCCcore-11.3.0",
@@ -3963,15 +3963,15 @@
           "version": "3.8.2-GCCcore-12.2.0",
           "full": "Bison/3.8.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Bison/3.8.2-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.8.2-GCCcore-12.2.0"
         },
         {
           "version": "3.8.2-GCCcore-12.2.0",
           "full": "Bison/3.8.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.8.2-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Bison/3.8.2-GCCcore-12.2.0"
         },
         {
           "version": "3.8.2-GCCcore-12.3.0",
@@ -3998,15 +3998,15 @@
           "version": "3.8.2",
           "full": "Bison/3.8.2",
           "default": true,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Bison/3.8.2"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.8.2"
         },
         {
           "version": "3.8.2",
           "full": "Bison/3.8.2",
           "default": true,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Bison/3.8.2"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Bison/3.8.2"
         }
       ],
       "n_versions": 37
@@ -4479,15 +4479,15 @@
           "version": "1.74.0-GCC-10.2.0",
           "full": "Boost/1.74.0-GCC-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Boost/1.74.0-GCC-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Boost/1.74.0-GCC-10.2.0"
         },
         {
           "version": "1.74.0-GCC-10.2.0",
           "full": "Boost/1.74.0-GCC-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Boost/1.74.0-GCC-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Boost/1.74.0-GCC-10.2.0"
         },
         {
           "version": "1.76.0-GCC-10.3.0",
@@ -5132,15 +5132,15 @@
           "version": "1.0.8-GCCcore-12.2.0",
           "full": "bzip2/1.0.8-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/bzip2/1.0.8-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/bzip2/1.0.8-GCCcore-12.2.0"
         },
         {
           "version": "1.0.8-GCCcore-12.2.0",
           "full": "bzip2/1.0.8-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/bzip2/1.0.8-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/bzip2/1.0.8-GCCcore-12.2.0"
         },
         {
           "version": "1.0.8-GCCcore-12.3.0",
@@ -5238,15 +5238,15 @@
           "version": "1.16.0-GCCcore-9.3.0",
           "full": "cairo/1.16.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/cairo/1.16.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/cairo/1.16.0-GCCcore-9.3.0"
         },
         {
           "version": "1.16.0-GCCcore-9.3.0",
           "full": "cairo/1.16.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/cairo/1.16.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/cairo/1.16.0-GCCcore-9.3.0"
         },
         {
           "version": "1.16.0-GCCcore-10.2.0",
@@ -5789,9 +5789,9 @@
     },
     {
       "name": "CellRanger-ATAC",
-      "description": "Cell Ranger ATAC is a set of analysis pipelines that process  Chromium Single Cell ATAC data.",
+      "description": "Cell Ranger ATAC is a set of analysis pipelines that process \nChromium Single Cell ATAC data.",
       "url": "https://support.10xgenomics.com/single-cell-atac/software/pipelines/latest/what-is-cell-ranger-atac",
-      "default": "2.1.0",
+      "default": "2.2.0",
       "eras": [
         "2020b",
         "legacy"
@@ -5814,19 +5814,26 @@
         {
           "version": "2.1.0",
           "full": "CellRanger-ATAC/2.1.0",
-          "default": true,
+          "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/CellRanger-ATAC/2.1.0"
         },
         {
           "version": "2.1.0",
           "full": "CellRanger-ATAC/2.1.0",
-          "default": true,
+          "default": false,
           "era": "legacy",
           "path": "/apps/eb/el8/common/modules/all/CellRanger-ATAC/2.1.0"
+        },
+        {
+          "version": "2.2.0",
+          "full": "CellRanger-ATAC/2.2.0",
+          "default": true,
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/CellRanger-ATAC/2.2.0.lua"
         }
       ],
-      "n_versions": 4
+      "n_versions": 5
     },
     {
       "name": "CellRanger-DNA",
@@ -5948,15 +5955,15 @@
           "version": "1.3.2",
           "full": "Cereal/1.3.2",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/Cereal/1.3.2"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/Cereal/1.3.2"
         },
         {
           "version": "1.3.2",
           "full": "Cereal/1.3.2",
           "default": true,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/Cereal/1.3.2"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/Cereal/1.3.2"
         },
         {
           "version": "1.3.2",
@@ -6542,15 +6549,15 @@
           "version": "3.18.4-GCCcore-10.2.0",
           "full": "CMake/3.18.4-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/CMake/3.18.4-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/CMake/3.18.4-GCCcore-10.2.0"
         },
         {
           "version": "3.18.4-GCCcore-10.2.0",
           "full": "CMake/3.18.4-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/CMake/3.18.4-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/CMake/3.18.4-GCCcore-10.2.0"
         },
         {
           "version": "3.18.4",
@@ -6823,15 +6830,15 @@
           "version": "2.222-GCCcore-14.3.0",
           "full": "Compress-Raw-Zlib/2.222-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/Compress-Raw-Zlib/2.222-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/Compress-Raw-Zlib/2.222-GCCcore-14.3.0.lua"
         },
         {
           "version": "2.222-GCCcore-14.3.0",
           "full": "Compress-Raw-Zlib/2.222-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/Compress-Raw-Zlib/2.222-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/Compress-Raw-Zlib/2.222-GCCcore-14.3.0"
         }
       ],
       "n_versions": 4
@@ -7592,15 +7599,15 @@
           "version": "11.4.1",
           "full": "CUDA/11.4.1",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/CUDA/11.4.1"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/CUDA/11.4.1"
         },
         {
           "version": "11.4.1",
           "full": "CUDA/11.4.1",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/CUDA/11.4.1"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/CUDA/11.4.1"
         },
         {
           "version": "11.4.2",
@@ -7620,15 +7627,15 @@
           "version": "11.7.0",
           "full": "CUDA/11.7.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/CUDA/11.7.0"
+          "era": "legacy",
+          "path": "/apps/eb/el8/common/modules/all/CUDA/11.7.0"
         },
         {
           "version": "11.7.0",
           "full": "CUDA/11.7.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/el8/common/modules/all/CUDA/11.7.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/CUDA/11.7.0"
         },
         {
           "version": "11.8.0",
@@ -7836,15 +7843,15 @@
           "version": "8.4.1.50-CUDA-11.7.0",
           "full": "cuDNN/8.4.1.50-CUDA-11.7.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/cuDNN/8.4.1.50-CUDA-11.7.0"
+          "era": "legacy",
+          "path": "/apps/eb/el8/common/modules/all/cuDNN/8.4.1.50-CUDA-11.7.0"
         },
         {
           "version": "8.4.1.50-CUDA-11.7.0",
           "full": "cuDNN/8.4.1.50-CUDA-11.7.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/el8/common/modules/all/cuDNN/8.4.1.50-CUDA-11.7.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/cuDNN/8.4.1.50-CUDA-11.7.0"
         },
         {
           "version": "8.5.0.96-CUDA-11.7.0",
@@ -7981,15 +7988,15 @@
           "version": "7.72.0-GCCcore-10.2.0",
           "full": "cURL/7.72.0-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/cURL/7.72.0-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/cURL/7.72.0-GCCcore-10.2.0"
         },
         {
           "version": "7.72.0-GCCcore-10.2.0",
           "full": "cURL/7.72.0-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/cURL/7.72.0-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/cURL/7.72.0-GCCcore-10.2.0"
         },
         {
           "version": "7.76.0-GCCcore-10.3.0",
@@ -8027,18 +8034,18 @@
           "path": "/apps/eb/2020b/skylake/modules/all/cURL/7.86.0-GCCcore-12.2.0"
         },
         {
-          "version": "8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w",
-          "full": "cURL/8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/cURL/8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w.lua"
-        },
-        {
           "version": "8.0.1-GCCcore-12.3.0-OpenSSL-1.1.1w",
           "full": "cURL/8.0.1-GCCcore-12.3.0-OpenSSL-1.1.1w",
           "default": false,
           "era": "legacy",
           "path": "/apps/kir/eb/skylake/modules/all/cURL/8.0.1-GCCcore-12.3.0-OpenSSL-1.1.1w.lua"
+        },
+        {
+          "version": "8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w",
+          "full": "cURL/8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/cURL/8.0.1-GCCcore-12.3.0OpenSSL-1.1.1w.lua"
         },
         {
           "version": "8.0.1-GCCcore-12.3.0",
@@ -8419,7 +8426,7 @@
     },
     {
       "name": "DB",
-      "description": "Berkeley DB enables the development of custom data management\n solutions, without the overhead traditionally associated with such custom\n projects.",
+      "description": "Berkeley DB enables the development of custom data management  solutions, without the overhead traditionally associated with such custom  projects.",
       "url": "https://www.oracle.com/technetwork/products/berkeleydb",
       "default": "18.1.40-GCCcore-14.3.0",
       "eras": [
@@ -8441,22 +8448,15 @@
           "version": "18.1.32-GCCcore-9.3.0",
           "full": "DB/18.1.32-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/DB/18.1.32-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/DB/18.1.32-GCCcore-9.3.0"
         },
         {
           "version": "18.1.32-GCCcore-9.3.0",
           "full": "DB/18.1.32-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/DB/18.1.32-GCCcore-9.3.0"
-        },
-        {
-          "version": "18.1.40-GCCcore-10.2.0",
-          "full": "DB/18.1.40-GCCcore-10.2.0",
-          "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/DB/18.1.40-GCCcore-10.2.0"
+          "path": "/apps/eb/dev/skylake/modules/all/DB/18.1.32-GCCcore-9.3.0"
         },
         {
           "version": "18.1.40-GCCcore-10.2.0",
@@ -8464,6 +8464,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/DB/18.1.40-GCCcore-10.2.0"
+        },
+        {
+          "version": "18.1.40-GCCcore-10.2.0",
+          "full": "DB/18.1.40-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/DB/18.1.40-GCCcore-10.2.0"
         },
         {
           "version": "18.1.40-GCCcore-10.3.0",
@@ -8511,15 +8518,15 @@
           "version": "18.1.40-GCCcore-14.3.0",
           "full": "DB/18.1.40-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/DB/18.1.40-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/DB/18.1.40-GCCcore-14.3.0"
         },
         {
           "version": "18.1.40-GCCcore-14.3.0",
           "full": "DB/18.1.40-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/DB/18.1.40-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/DB/18.1.40-GCCcore-14.3.0.lua"
         }
       ],
       "n_versions": 13
@@ -8574,15 +8581,15 @@
           "version": "1.859-GCCcore-14.3.0",
           "full": "DB_File/1.859-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/DB_File/1.859-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/DB_File/1.859-GCCcore-14.3.0.lua"
         },
         {
           "version": "1.859-GCCcore-14.3.0",
           "full": "DB_File/1.859-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/DB_File/1.859-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/DB_File/1.859-GCCcore-14.3.0"
         }
       ],
       "n_versions": 7
@@ -8638,15 +8645,15 @@
           "version": "4.055-GCC-14.3.0",
           "full": "DBD-mysql/4.055-GCC-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/DBD-mysql/4.055-GCC-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/DBD-mysql/4.055-GCC-14.3.0"
         },
         {
           "version": "4.055-GCC-14.3.0",
           "full": "DBD-mysql/4.055-GCC-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/DBD-mysql/4.055-GCC-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/DBD-mysql/4.055-GCC-14.3.0.lua"
         }
       ],
       "n_versions": 7
@@ -10359,15 +10366,15 @@
           "version": "2.4.9-GCCcore-12.2.0",
           "full": "expat/2.4.9-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/expat/2.4.9-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/expat/2.4.9-GCCcore-12.2.0"
         },
         {
           "version": "2.4.9-GCCcore-12.2.0",
           "full": "expat/2.4.9-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/expat/2.4.9-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/expat/2.4.9-GCCcore-12.2.0"
         },
         {
           "version": "2.5.0-GCCcore-12.3.0",
@@ -10659,6 +10666,13 @@
           "full": "FastQC/0.11.9-Java-11",
           "default": false,
           "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/FastQC/0.11.9-Java-11"
+        },
+        {
+          "version": "0.11.9-Java-11",
+          "full": "FastQC/0.11.9-Java-11",
+          "default": false,
+          "era": "legacy",
           "path": "/apps/eb/dev/skylake/modules/all/FastQC/0.11.9-Java-11"
         },
         {
@@ -10667,13 +10681,6 @@
           "default": false,
           "era": "2023a",
           "path": "/apps/eb/el8/2023a/skylake/modules/all/FastQC/0.11.9-Java-11"
-        },
-        {
-          "version": "0.11.9-Java-11",
-          "full": "FastQC/0.11.9-Java-11",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/FastQC/0.11.9-Java-11"
         },
         {
           "version": "0.12.1-Java-11",
@@ -10767,15 +10774,15 @@
           "version": "2.1.11-GCCcore-12.2.0",
           "full": "FastTree/2.1.11-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/FastTree/2.1.11-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/FastTree/2.1.11-GCCcore-12.2.0"
         },
         {
           "version": "2.1.11-GCCcore-12.2.0",
           "full": "FastTree/2.1.11-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/FastTree/2.1.11-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/FastTree/2.1.11-GCCcore-12.2.0"
         },
         {
           "version": "2.1.11-GCCcore-12.3.0",
@@ -10991,22 +10998,15 @@
           "version": "3.3.8-gompi-2020a",
           "full": "FFTW/3.3.8-gompi-2020a",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/FFTW/3.3.8-gompi-2020a"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/FFTW/3.3.8-gompi-2020a"
         },
         {
           "version": "3.3.8-gompi-2020a",
           "full": "FFTW/3.3.8-gompi-2020a",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/FFTW/3.3.8-gompi-2020a"
-        },
-        {
-          "version": "3.3.8-gompi-2020b",
-          "full": "FFTW/3.3.8-gompi-2020b",
-          "default": false,
           "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/FFTW/3.3.8-gompi-2020b"
+          "path": "/apps/eb/2020b/skylake/modules/all/FFTW/3.3.8-gompi-2020a"
         },
         {
           "version": "3.3.8-gompi-2020b",
@@ -11014,6 +11014,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/dev/skylake/modules/all/FFTW/3.3.8-gompi-2020b"
+        },
+        {
+          "version": "3.3.8-gompi-2020b",
+          "full": "FFTW/3.3.8-gompi-2020b",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/FFTW/3.3.8-gompi-2020b"
         },
         {
           "version": "3.3.8-gompic-2018b",
@@ -11660,22 +11667,15 @@
           "version": "2.6.4-GCCcore-9.3.0",
           "full": "flex/2.6.4-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/flex/2.6.4-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-9.3.0"
         },
         {
           "version": "2.6.4-GCCcore-9.3.0",
           "full": "flex/2.6.4-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-9.3.0"
-        },
-        {
-          "version": "2.6.4-GCCcore-10.2.0",
-          "full": "flex/2.6.4-GCCcore-10.2.0",
-          "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/flex/2.6.4-GCCcore-9.3.0"
         },
         {
           "version": "2.6.4-GCCcore-10.2.0",
@@ -11685,11 +11685,11 @@
           "path": "/apps/eb/dev/skylake/modules/all/flex/2.6.4-GCCcore-10.2.0"
         },
         {
-          "version": "2.6.4-GCCcore-10.3.0",
-          "full": "flex/2.6.4-GCCcore-10.3.0",
+          "version": "2.6.4-GCCcore-10.2.0",
+          "full": "flex/2.6.4-GCCcore-10.2.0",
           "default": false,
           "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-10.3.0"
+          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-10.2.0"
         },
         {
           "version": "2.6.4-GCCcore-10.3.0",
@@ -11697,6 +11697,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/skylake/modules/all/flex/2.6.4-GCCcore-10.3.0"
+        },
+        {
+          "version": "2.6.4-GCCcore-10.3.0",
+          "full": "flex/2.6.4-GCCcore-10.3.0",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4-GCCcore-10.3.0"
         },
         {
           "version": "2.6.4-GCCcore-11.2.0",
@@ -11751,6 +11758,13 @@
           "version": "2.6.4",
           "full": "flex/2.6.4",
           "default": true,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4"
+        },
+        {
+          "version": "2.6.4",
+          "full": "flex/2.6.4",
+          "default": true,
           "era": "2022b",
           "path": "/apps/eb/2022b/skylake/modules/all/flex/2.6.4"
         },
@@ -11760,13 +11774,6 @@
           "default": true,
           "era": "legacy",
           "path": "/apps/eb/skylake/modules/all/flex/2.6.4"
-        },
-        {
-          "version": "2.6.4",
-          "full": "flex/2.6.4",
-          "default": true,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/flex/2.6.4"
         }
       ],
       "n_versions": 27
@@ -11961,15 +11968,15 @@
           "version": "2.13.92-GCCcore-9.3.0",
           "full": "fontconfig/2.13.92-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/fontconfig/2.13.92-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/fontconfig/2.13.92-GCCcore-9.3.0"
         },
         {
           "version": "2.13.92-GCCcore-9.3.0",
           "full": "fontconfig/2.13.92-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/fontconfig/2.13.92-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/fontconfig/2.13.92-GCCcore-9.3.0"
         },
         {
           "version": "2.13.92-GCCcore-10.2.0",
@@ -12101,22 +12108,15 @@
           "version": "2020a",
           "full": "foss/2020a",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/foss/2020a"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/foss/2020a"
         },
         {
           "version": "2020a",
           "full": "foss/2020a",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/foss/2020a"
-        },
-        {
-          "version": "2020b",
-          "full": "foss/2020b",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/foss/2020b"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/foss/2020a"
         },
         {
           "version": "2020b",
@@ -12124,6 +12124,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/foss/2020b"
+        },
+        {
+          "version": "2020b",
+          "full": "foss/2020b",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/foss/2020b"
         },
         {
           "version": "2021a",
@@ -12399,15 +12406,15 @@
           "version": "2.10.1-GCCcore-9.3.0",
           "full": "freetype/2.10.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/freetype/2.10.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/freetype/2.10.1-GCCcore-9.3.0"
         },
         {
           "version": "2.10.1-GCCcore-9.3.0",
           "full": "freetype/2.10.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/freetype/2.10.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/freetype/2.10.1-GCCcore-9.3.0"
         },
         {
           "version": "2.10.3-GCCcore-10.2.0",
@@ -12883,15 +12890,15 @@
           "version": "9.3.0",
           "full": "GCC/9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/GCC/9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/GCC/9.3.0"
         },
         {
           "version": "9.3.0",
           "full": "GCC/9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/GCC/9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/GCC/9.3.0"
         },
         {
           "version": "10.2.0",
@@ -13032,15 +13039,15 @@
           "version": "9.3.0",
           "full": "GCCcore/9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/GCCcore/9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/GCCcore/9.3.0"
         },
         {
           "version": "9.3.0",
           "full": "GCCcore/9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/GCCcore/9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/GCCcore/9.3.0"
         },
         {
           "version": "10.2.0",
@@ -13060,15 +13067,15 @@
           "version": "10.3.0",
           "full": "GCCcore/10.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/GCCcore/10.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/GCCcore/10.3.0"
         },
         {
           "version": "10.3.0",
           "full": "GCCcore/10.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/GCCcore/10.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/GCCcore/10.3.0"
         },
         {
           "version": "11.2.0",
@@ -13309,14 +13316,14 @@
           "full": "GDAL/3.0.2-foss-2019b-Python-3.7.4",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/GDAL/3.0.2-foss-2019b-Python-3.7.4"
+          "path": "/apps/eb/skylake/modules/all/GDAL/3.0.2-foss-2019b-Python-3.7.4"
         },
         {
           "version": "3.0.2-foss-2019b-Python-3.7.4",
           "full": "GDAL/3.0.2-foss-2019b-Python-3.7.4",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/GDAL/3.0.2-foss-2019b-Python-3.7.4"
+          "path": "/apps/eb/dev/skylake/modules/all/GDAL/3.0.2-foss-2019b-Python-3.7.4"
         },
         {
           "version": "3.0.4-foss-2020a-Python-3.8.2",
@@ -13503,8 +13510,8 @@
           "version": "2.42.6-GCCcore-11.2.0",
           "full": "Gdk-Pixbuf/2.42.6-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Gdk-Pixbuf/2.42.6-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/Gdk-Pixbuf/2.42.6-GCCcore-11.2.0"
         },
         {
           "version": "2.42.6-GCCcore-11.2.0",
@@ -13517,8 +13524,8 @@
           "version": "2.42.6-GCCcore-11.2.0",
           "full": "Gdk-Pixbuf/2.42.6-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/Gdk-Pixbuf/2.42.6-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Gdk-Pixbuf/2.42.6-GCCcore-11.2.0"
         },
         {
           "version": "2.42.8-GCCcore-11.3.0",
@@ -13827,15 +13834,15 @@
           "version": "0.21-GCCcore-10.2.0",
           "full": "gettext/0.21-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/gettext/0.21-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/gettext/0.21-GCCcore-10.2.0"
         },
         {
           "version": "0.21-GCCcore-10.2.0",
           "full": "gettext/0.21-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/gettext/0.21-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/gettext/0.21-GCCcore-10.2.0"
         },
         {
           "version": "0.21-GCCcore-10.3.0",
@@ -13862,15 +13869,15 @@
           "version": "0.21",
           "full": "gettext/0.21",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/gettext/0.21"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/gettext/0.21"
         },
         {
           "version": "0.21",
           "full": "gettext/0.21",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/gettext/0.21"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/gettext/0.21"
         },
         {
           "version": "0.21.1-GCCcore-12.2.0",
@@ -14107,15 +14114,15 @@
           "version": "9.52-GCCcore-9.3.0",
           "full": "Ghostscript/9.52-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Ghostscript/9.52-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Ghostscript/9.52-GCCcore-9.3.0"
         },
         {
           "version": "9.52-GCCcore-9.3.0",
           "full": "Ghostscript/9.52-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Ghostscript/9.52-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Ghostscript/9.52-GCCcore-9.3.0"
         },
         {
           "version": "9.53.3-GCCcore-10.2.0",
@@ -14340,15 +14347,15 @@
           "version": "2.38.1-GCCcore-12.2.0-nodocs",
           "full": "git/2.38.1-GCCcore-12.2.0-nodocs",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/git/2.38.1-GCCcore-12.2.0-nodocs"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/git/2.38.1-GCCcore-12.2.0-nodocs"
         },
         {
           "version": "2.38.1-GCCcore-12.2.0-nodocs",
           "full": "git/2.38.1-GCCcore-12.2.0-nodocs",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/git/2.38.1-GCCcore-12.2.0-nodocs"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/git/2.38.1-GCCcore-12.2.0-nodocs"
         },
         {
           "version": "2.41.0-GCCcore-12.3.0-nodocs",
@@ -14886,15 +14893,15 @@
           "version": "6.2.0-GCCcore-10.2.0",
           "full": "GMP/6.2.0-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/GMP/6.2.0-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/GMP/6.2.0-GCCcore-10.2.0"
         },
         {
           "version": "6.2.0-GCCcore-10.2.0",
           "full": "GMP/6.2.0-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/GMP/6.2.0-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/GMP/6.2.0-GCCcore-10.2.0"
         },
         {
           "version": "6.2.1-GCCcore-10.3.0",
@@ -15285,15 +15292,15 @@
           "version": "2020a",
           "full": "gompi/2020a",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/gompi/2020a"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/gompi/2020a"
         },
         {
           "version": "2020a",
           "full": "gompi/2020a",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/gompi/2020a"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/gompi/2020a"
         },
         {
           "version": "2020b",
@@ -15502,15 +15509,15 @@
           "version": "3.1-GCCcore-9.3.0",
           "full": "gperf/3.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/gperf/3.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/gperf/3.1-GCCcore-9.3.0"
         },
         {
           "version": "3.1-GCCcore-9.3.0",
           "full": "gperf/3.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/gperf/3.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/gperf/3.1-GCCcore-9.3.0"
         },
         {
           "version": "3.1-GCCcore-10.2.0",
@@ -15824,22 +15831,15 @@
           "version": "1.22.4-GCCcore-9.3.0",
           "full": "groff/1.22.4-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/groff/1.22.4-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/groff/1.22.4-GCCcore-9.3.0"
         },
         {
           "version": "1.22.4-GCCcore-9.3.0",
           "full": "groff/1.22.4-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/groff/1.22.4-GCCcore-9.3.0"
-        },
-        {
-          "version": "1.22.4-GCCcore-10.2.0",
-          "full": "groff/1.22.4-GCCcore-10.2.0",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/groff/1.22.4-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/groff/1.22.4-GCCcore-9.3.0"
         },
         {
           "version": "1.22.4-GCCcore-10.2.0",
@@ -15847,6 +15847,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/groff/1.22.4-GCCcore-10.2.0"
+        },
+        {
+          "version": "1.22.4-GCCcore-10.2.0",
+          "full": "groff/1.22.4-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/groff/1.22.4-GCCcore-10.2.0"
         },
         {
           "version": "1.22.4-GCCcore-10.3.0",
@@ -15873,15 +15880,15 @@
           "version": "1.22.4-GCCcore-12.2.0",
           "full": "groff/1.22.4-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/groff/1.22.4-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/groff/1.22.4-GCCcore-12.2.0"
         },
         {
           "version": "1.22.4-GCCcore-12.2.0",
           "full": "groff/1.22.4-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/groff/1.22.4-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/groff/1.22.4-GCCcore-12.2.0"
         },
         {
           "version": "1.22.4-GCCcore-12.3.0",
@@ -16056,15 +16063,15 @@
           "version": "2.7-GCC-12.2.0",
           "full": "GSL/2.7-GCC-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/GSL/2.7-GCC-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/GSL/2.7-GCC-12.2.0"
         },
         {
           "version": "2.7-GCC-12.2.0",
           "full": "GSL/2.7-GCC-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/GSL/2.7-GCC-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/GSL/2.7-GCC-12.2.0"
         },
         {
           "version": "2.7-GCC-12.3.0",
@@ -16773,15 +16780,15 @@
           "version": "2.8.2-GCCcore-11.2.0",
           "full": "HarfBuzz/2.8.2-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/HarfBuzz/2.8.2-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/HarfBuzz/2.8.2-GCCcore-11.2.0"
         },
         {
           "version": "2.8.2-GCCcore-11.2.0",
           "full": "HarfBuzz/2.8.2-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/HarfBuzz/2.8.2-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/HarfBuzz/2.8.2-GCCcore-11.2.0"
         },
         {
           "version": "4.2.1-GCCcore-11.3.0",
@@ -16961,14 +16968,14 @@
           "full": "HDF/4.2.14-GCCcore-8.3.0",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/HDF/4.2.14-GCCcore-8.3.0"
+          "path": "/apps/eb/dev/skylake/modules/all/HDF/4.2.14-GCCcore-8.3.0"
         },
         {
           "version": "4.2.14-GCCcore-8.3.0",
           "full": "HDF/4.2.14-GCCcore-8.3.0",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/HDF/4.2.14-GCCcore-8.3.0"
+          "path": "/apps/eb/skylake/modules/all/HDF/4.2.14-GCCcore-8.3.0"
         },
         {
           "version": "4.2.15-GCCcore-9.3.0",
@@ -17216,15 +17223,15 @@
           "version": "1.47.4",
           "full": "help2man/1.47.4",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/help2man/1.47.4"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/help2man/1.47.4"
         },
         {
           "version": "1.47.4",
           "full": "help2man/1.47.4",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/help2man/1.47.4"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/help2man/1.47.4"
         },
         {
           "version": "1.47.7-GCCcore-8.2.0",
@@ -17307,15 +17314,15 @@
           "version": "1.49.2-GCCcore-12.2.0",
           "full": "help2man/1.49.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/help2man/1.49.2-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/help2man/1.49.2-GCCcore-12.2.0"
         },
         {
           "version": "1.49.2-GCCcore-12.2.0",
           "full": "help2man/1.49.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/help2man/1.49.2-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/help2man/1.49.2-GCCcore-12.2.0"
         },
         {
           "version": "1.49.3-GCCcore-12.3.0",
@@ -17514,15 +17521,15 @@
           "version": "2.2.1-gompi-2022b",
           "full": "HISAT2/2.2.1-gompi-2022b",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/HISAT2/2.2.1-gompi-2022b"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/HISAT2/2.2.1-gompi-2022b"
         },
         {
           "version": "2.2.1-gompi-2022b",
           "full": "HISAT2/2.2.1-gompi-2022b",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/HISAT2/2.2.1-gompi-2022b"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/HISAT2/2.2.1-gompi-2022b"
         },
         {
           "version": "2.2.1-gompi-2023a",
@@ -17783,15 +17790,15 @@
           "version": "1.11-GCC-10.2.0",
           "full": "HTSlib/1.11-GCC-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/HTSlib/1.11-GCC-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/HTSlib/1.11-GCC-10.2.0"
         },
         {
           "version": "1.11-GCC-10.2.0",
           "full": "HTSlib/1.11-GCC-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/HTSlib/1.11-GCC-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/HTSlib/1.11-GCC-10.2.0"
         },
         {
           "version": "1.12-GCC-9.3.0",
@@ -18019,15 +18026,15 @@
           "version": "2.2.0-GCCcore-9.3.0",
           "full": "hwloc/2.2.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/hwloc/2.2.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/hwloc/2.2.0-GCCcore-9.3.0"
         },
         {
           "version": "2.2.0-GCCcore-9.3.0",
           "full": "hwloc/2.2.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/hwloc/2.2.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/hwloc/2.2.0-GCCcore-9.3.0"
         },
         {
           "version": "2.2.0-GCCcore-10.2.0",
@@ -18362,15 +18369,15 @@
           "version": "66.1-GCCcore-9.3.0",
           "full": "ICU/66.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/ICU/66.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/ICU/66.1-GCCcore-9.3.0"
         },
         {
           "version": "66.1-GCCcore-9.3.0",
           "full": "ICU/66.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/ICU/66.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/ICU/66.1-GCCcore-9.3.0"
         },
         {
           "version": "67.1-GCCcore-10.2.0",
@@ -19680,15 +19687,15 @@
           "version": "2.30.0-GCCcore-12.2.0",
           "full": "ISA-L/2.30.0-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/ISA-L/2.30.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/ISA-L/2.30.0-GCCcore-12.2.0"
         },
         {
           "version": "2.30.0-GCCcore-12.2.0",
           "full": "ISA-L/2.30.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/ISA-L/2.30.0-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/ISA-L/2.30.0-GCCcore-12.2.0"
         },
         {
           "version": "2.30.0-GCCcore-12.3.0",
@@ -20016,7 +20023,7 @@
     {
       "name": "Java",
       "description": "Java Platform, Standard Edition (Java SE) lets you develop and deploy  Java applications on desktops and servers.",
-      "url": "",
+      "url": "http://openjdk.java.net",
       "default": "11.0.2",
       "eras": [
         "2020b",
@@ -20093,14 +20100,14 @@
           "full": "Java/11.0.2",
           "default": true,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/Java/11.0.2"
+          "path": "/apps/eb/dev/skylake/modules/all/Java/11.0.2"
         },
         {
           "version": "11.0.2",
           "full": "Java/11.0.2",
           "default": true,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Java/11.0.2"
+          "path": "/apps/eb/skylake/modules/all/Java/11.0.2"
         }
       ],
       "n_versions": 11
@@ -20289,7 +20296,7 @@
     },
     {
       "name": "jemalloc",
-      "description": "jemalloc is a general purpose malloc(3) implementation that emphasizes fragmentation avoidance and\n scalable concurrency support.",
+      "description": "jemalloc is a general purpose malloc(3) implementation that emphasizes fragmentation avoidance and  scalable concurrency support.",
       "url": "https://jemalloc.net",
       "default": "5.3.0-GCCcore-14.3.0",
       "eras": [
@@ -20367,15 +20374,15 @@
           "version": "5.3.0-GCCcore-12.2.0",
           "full": "jemalloc/5.3.0-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/jemalloc/5.3.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/jemalloc/5.3.0-GCCcore-12.2.0"
         },
         {
           "version": "5.3.0-GCCcore-12.2.0",
           "full": "jemalloc/5.3.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/jemalloc/5.3.0-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/jemalloc/5.3.0-GCCcore-12.2.0"
         },
         {
           "version": "5.3.0-GCCcore-12.3.0",
@@ -20388,15 +20395,15 @@
           "version": "5.3.0-GCCcore-14.3.0",
           "full": "jemalloc/5.3.0-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/jemalloc/5.3.0-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/jemalloc/5.3.0-GCCcore-14.3.0"
         },
         {
           "version": "5.3.0-GCCcore-14.3.0",
           "full": "jemalloc/5.3.0-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/jemalloc/5.3.0-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/jemalloc/5.3.0-GCCcore-14.3.0.lua"
         }
       ],
       "n_versions": 14
@@ -20639,15 +20646,15 @@
           "version": "1.0.5-GCCcore-14.3.0",
           "full": "Judy/1.0.5-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/Judy/1.0.5-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/Judy/1.0.5-GCCcore-14.3.0.lua"
         },
         {
           "version": "1.0.5-GCCcore-14.3.0",
           "full": "Judy/1.0.5-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/Judy/1.0.5-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/Judy/1.0.5-GCCcore-14.3.0"
         }
       ],
       "n_versions": 11
@@ -21813,15 +21820,15 @@
           "version": "0.3.113-GCCcore-14.3.0",
           "full": "libaio/0.3.113-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/libaio/0.3.113-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/libaio/0.3.113-GCCcore-14.3.0"
         },
         {
           "version": "0.3.113-GCCcore-14.3.0",
           "full": "libaio/0.3.113-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/libaio/0.3.113-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/libaio/0.3.113-GCCcore-14.3.0.lua"
         }
       ],
       "n_versions": 11
@@ -21843,15 +21850,15 @@
           "version": "3.4.3-GCCcore-10.2.0",
           "full": "libarchive/3.4.3-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libarchive/3.4.3-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libarchive/3.4.3-GCCcore-10.2.0"
         },
         {
           "version": "3.4.3-GCCcore-10.2.0",
           "full": "libarchive/3.4.3-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libarchive/3.4.3-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libarchive/3.4.3-GCCcore-10.2.0"
         },
         {
           "version": "3.5.1-GCCcore-10.3.0",
@@ -22240,15 +22247,15 @@
           "version": "1.5.8-GCCcore-11.2.0",
           "full": "libepoxy/1.5.8-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libepoxy/1.5.8-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libepoxy/1.5.8-GCCcore-11.2.0"
         },
         {
           "version": "1.5.8-GCCcore-11.2.0",
           "full": "libepoxy/1.5.8-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libepoxy/1.5.8-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libepoxy/1.5.8-GCCcore-11.2.0"
         },
         {
           "version": "1.5.10-GCCcore-11.3.0",
@@ -22338,15 +22345,15 @@
           "version": "2.1.12-GCCcore-10.2.0",
           "full": "libevent/2.1.12-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libevent/2.1.12-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libevent/2.1.12-GCCcore-10.2.0"
         },
         {
           "version": "2.1.12-GCCcore-10.2.0",
           "full": "libevent/2.1.12-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libevent/2.1.12-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libevent/2.1.12-GCCcore-10.2.0"
         },
         {
           "version": "2.1.12-GCCcore-10.3.0",
@@ -22436,15 +22443,15 @@
           "version": "1.11.0-GCCcore-9.3.0",
           "full": "libfabric/1.11.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libfabric/1.11.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libfabric/1.11.0-GCCcore-9.3.0"
         },
         {
           "version": "1.11.0-GCCcore-9.3.0",
           "full": "libfabric/1.11.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libfabric/1.11.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libfabric/1.11.0-GCCcore-9.3.0"
         },
         {
           "version": "1.11.0-GCCcore-10.2.0",
@@ -22898,18 +22905,18 @@
           "path": "/apps/eb/2022b/skylake/modules/all/libgit2/1.5.0-GCCcore-12.2.0"
         },
         {
-          "version": "1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w",
-          "full": "libgit2/1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/libgit2/1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w.lua"
-        },
-        {
           "version": "1.7.1-GCCcore-12.3.0-OpenSSL-1.1.1w",
           "full": "libgit2/1.7.1-GCCcore-12.3.0-OpenSSL-1.1.1w",
           "default": false,
           "era": "legacy",
           "path": "/apps/kir/eb/skylake/modules/all/libgit2/1.7.1-GCCcore-12.3.0-OpenSSL-1.1.1w.lua"
+        },
+        {
+          "version": "1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w",
+          "full": "libgit2/1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/libgit2/1.7.1-GCCcore-12.3.0OpenSSL-1.1.1w.lua"
         },
         {
           "version": "1.7.1-GCCcore-12.3.0",
@@ -22965,15 +22972,15 @@
           "version": "9.0.1-GCCcore-9.3.0",
           "full": "libGLU/9.0.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libGLU/9.0.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libGLU/9.0.1-GCCcore-9.3.0"
         },
         {
           "version": "9.0.1-GCCcore-9.3.0",
           "full": "libGLU/9.0.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libGLU/9.0.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libGLU/9.0.1-GCCcore-9.3.0"
         },
         {
           "version": "9.0.1-GCCcore-10.2.0",
@@ -23426,15 +23433,15 @@
           "version": "2.0.4-GCCcore-9.3.0",
           "full": "libjpeg-turbo/2.0.4-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libjpeg-turbo/2.0.4-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libjpeg-turbo/2.0.4-GCCcore-9.3.0"
         },
         {
           "version": "2.0.4-GCCcore-9.3.0",
           "full": "libjpeg-turbo/2.0.4-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libjpeg-turbo/2.0.4-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libjpeg-turbo/2.0.4-GCCcore-9.3.0"
         },
         {
           "version": "2.0.5-GCCcore-10.2.0",
@@ -23685,15 +23692,15 @@
           "version": "0.16-GCCcore-9.3.0",
           "full": "libpciaccess/0.16-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libpciaccess/0.16-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libpciaccess/0.16-GCCcore-9.3.0"
         },
         {
           "version": "0.16-GCCcore-9.3.0",
           "full": "libpciaccess/0.16-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libpciaccess/0.16-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libpciaccess/0.16-GCCcore-9.3.0"
         },
         {
           "version": "0.16-GCCcore-10.2.0",
@@ -23934,15 +23941,15 @@
           "version": "8.0-GCCcore-9.3.0",
           "full": "libreadline/8.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libreadline/8.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libreadline/8.0-GCCcore-9.3.0"
         },
         {
           "version": "8.0-GCCcore-9.3.0",
           "full": "libreadline/8.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libreadline/8.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libreadline/8.0-GCCcore-9.3.0"
         },
         {
           "version": "8.0-GCCcore-10.2.0",
@@ -23983,15 +23990,15 @@
           "version": "8.2-GCCcore-12.2.0",
           "full": "libreadline/8.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libreadline/8.2-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/libreadline/8.2-GCCcore-12.2.0"
         },
         {
           "version": "8.2-GCCcore-12.2.0",
           "full": "libreadline/8.2-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/libreadline/8.2-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libreadline/8.2-GCCcore-12.2.0"
         },
         {
           "version": "8.2-GCCcore-12.3.0",
@@ -24464,15 +24471,15 @@
           "version": "4.1.0-GCCcore-9.3.0",
           "full": "LibTIFF/4.1.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/LibTIFF/4.1.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/LibTIFF/4.1.0-GCCcore-9.3.0"
         },
         {
           "version": "4.1.0-GCCcore-9.3.0",
           "full": "LibTIFF/4.1.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/LibTIFF/4.1.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/LibTIFF/4.1.0-GCCcore-9.3.0"
         },
         {
           "version": "4.1.0-GCCcore-10.2.0",
@@ -24544,14 +24551,14 @@
           "full": "libtirpc/1.2.6-GCCcore-8.3.0",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libtirpc/1.2.6-GCCcore-8.3.0"
+          "path": "/apps/eb/skylake/modules/all/libtirpc/1.2.6-GCCcore-8.3.0"
         },
         {
           "version": "1.2.6-GCCcore-8.3.0",
           "full": "libtirpc/1.2.6-GCCcore-8.3.0",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/libtirpc/1.2.6-GCCcore-8.3.0"
+          "path": "/apps/eb/dev/skylake/modules/all/libtirpc/1.2.6-GCCcore-8.3.0"
         },
         {
           "version": "1.2.6-GCCcore-9.3.0",
@@ -24698,22 +24705,15 @@
           "version": "2.4.6-GCCcore-9.3.0",
           "full": "libtool/2.4.6-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libtool/2.4.6-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libtool/2.4.6-GCCcore-9.3.0"
         },
         {
           "version": "2.4.6-GCCcore-9.3.0",
           "full": "libtool/2.4.6-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libtool/2.4.6-GCCcore-9.3.0"
-        },
-        {
-          "version": "2.4.6-GCCcore-10.2.0",
-          "full": "libtool/2.4.6-GCCcore-10.2.0",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libtool/2.4.6-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libtool/2.4.6-GCCcore-9.3.0"
         },
         {
           "version": "2.4.6-GCCcore-10.2.0",
@@ -24721,6 +24721,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/libtool/2.4.6-GCCcore-10.2.0"
+        },
+        {
+          "version": "2.4.6-GCCcore-10.2.0",
+          "full": "libtool/2.4.6-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libtool/2.4.6-GCCcore-10.2.0"
         },
         {
           "version": "2.4.6-GCCcore-10.3.0",
@@ -24754,15 +24761,15 @@
           "version": "2.4.7-GCCcore-12.2.0",
           "full": "libtool/2.4.7-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/libtool/2.4.7-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libtool/2.4.7-GCCcore-12.2.0"
         },
         {
           "version": "2.4.7-GCCcore-12.2.0",
           "full": "libtool/2.4.7-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libtool/2.4.7-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/libtool/2.4.7-GCCcore-12.2.0"
         },
         {
           "version": "2.4.7-GCCcore-12.3.0",
@@ -25042,15 +25049,15 @@
           "version": "1.2.0-GCCcore-11.2.0",
           "full": "libwebp/1.2.0-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libwebp/1.2.0-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libwebp/1.2.0-GCCcore-11.2.0"
         },
         {
           "version": "1.2.0-GCCcore-11.2.0",
           "full": "libwebp/1.2.0-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libwebp/1.2.0-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libwebp/1.2.0-GCCcore-11.2.0"
         },
         {
           "version": "1.2.4-GCCcore-11.3.0",
@@ -25166,15 +25173,15 @@
           "version": "2.9.10-GCCcore-9.3.0",
           "full": "libxml2/2.9.10-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libxml2/2.9.10-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libxml2/2.9.10-GCCcore-9.3.0"
         },
         {
           "version": "2.9.10-GCCcore-9.3.0",
           "full": "libxml2/2.9.10-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libxml2/2.9.10-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libxml2/2.9.10-GCCcore-9.3.0"
         },
         {
           "version": "2.9.10-GCCcore-10.2.0",
@@ -25215,15 +25222,15 @@
           "version": "2.10.3-GCCcore-12.2.0",
           "full": "libxml2/2.10.3-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libxml2/2.10.3-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/libxml2/2.10.3-GCCcore-12.2.0"
         },
         {
           "version": "2.10.3-GCCcore-12.2.0",
           "full": "libxml2/2.10.3-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/libxml2/2.10.3-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libxml2/2.10.3-GCCcore-12.2.0"
         },
         {
           "version": "2.11.4-GCCcore-12.3.0",
@@ -25385,15 +25392,15 @@
           "version": "0.2.2-GCCcore-9.3.0",
           "full": "libyaml/0.2.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/libyaml/0.2.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/libyaml/0.2.2-GCCcore-9.3.0"
         },
         {
           "version": "0.2.2-GCCcore-9.3.0",
           "full": "libyaml/0.2.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/libyaml/0.2.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/libyaml/0.2.2-GCCcore-9.3.0"
         },
         {
           "version": "0.2.5-GCCcore-10.2.0",
@@ -26065,15 +26072,15 @@
           "version": "1.9.2-GCCcore-9.3.0",
           "full": "lz4/1.9.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/lz4/1.9.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/lz4/1.9.2-GCCcore-9.3.0"
         },
         {
           "version": "1.9.2-GCCcore-9.3.0",
           "full": "lz4/1.9.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/lz4/1.9.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/lz4/1.9.2-GCCcore-9.3.0"
         },
         {
           "version": "1.9.2-GCCcore-10.2.0",
@@ -26313,15 +26320,15 @@
           "version": "1.4.18-GCCcore-9.3.0",
           "full": "M4/1.4.18-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/M4/1.4.18-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18-GCCcore-9.3.0"
         },
         {
           "version": "1.4.18-GCCcore-9.3.0",
           "full": "M4/1.4.18-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/M4/1.4.18-GCCcore-9.3.0"
         },
         {
           "version": "1.4.18-GCCcore-10.2.0",
@@ -26341,22 +26348,15 @@
           "version": "1.4.18-GCCcore-10.3.0",
           "full": "M4/1.4.18-GCCcore-10.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/M4/1.4.18-GCCcore-10.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18-GCCcore-10.3.0"
         },
         {
           "version": "1.4.18-GCCcore-10.3.0",
           "full": "M4/1.4.18-GCCcore-10.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18-GCCcore-10.3.0"
-        },
-        {
-          "version": "1.4.18",
-          "full": "M4/1.4.18",
-          "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/M4/1.4.18-GCCcore-10.3.0"
         },
         {
           "version": "1.4.18",
@@ -26364,6 +26364,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/skylake/modules/all/M4/1.4.18"
+        },
+        {
+          "version": "1.4.18",
+          "full": "M4/1.4.18",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.18"
         },
         {
           "version": "1.4.19-GCCcore-11.2.0",
@@ -26404,6 +26411,13 @@
           "version": "1.4.19",
           "full": "M4/1.4.19",
           "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.19"
+        },
+        {
+          "version": "1.4.19",
+          "full": "M4/1.4.19",
+          "default": false,
           "era": "legacy",
           "path": "/apps/eb/dev/skylake/modules/all/M4/1.4.19"
         },
@@ -26420,13 +26434,6 @@
           "default": false,
           "era": "2023a",
           "path": "/apps/eb/el8/2023a/skylake/modules/all/M4/1.4.19"
-        },
-        {
-          "version": "1.4.19",
-          "full": "M4/1.4.19",
-          "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/M4/1.4.19"
         },
         {
           "version": "1.4.20-GCCcore-14.3.0",
@@ -26579,6 +26586,25 @@
       "n_versions": 1
     },
     {
+      "name": "MAGMA",
+      "description": "MAGMA is a tool for gene analysis and generalized gene-set analysis of GWAS data. It can be used to analyse both raw genotype data as well as summary SNP p-values from a previous  GWAS or meta-analysis.",
+      "url": "https://ctg.cncr.nl/software/magma",
+      "default": "1.07bb-GCC-8.3.0",
+      "eras": [
+        "legacy"
+      ],
+      "versions": [
+        {
+          "version": "1.07bb-GCC-8.3.0",
+          "full": "MAGMA/1.07bb-GCC-8.3.0",
+          "default": true,
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/MAGMA/1.07bb-GCC-8.3.0"
+        }
+      ],
+      "n_versions": 1
+    },
+    {
       "name": "magma",
       "description": "The MAGMA project aims to develop a dense linear algebra library similar to  LAPACK but for heterogeneous/hybrid architectures, starting with current Multicore+GPU systems.",
       "url": "https://icl.cs.utk.edu/magma/",
@@ -26633,25 +26659,6 @@
         }
       ],
       "n_versions": 6
-    },
-    {
-      "name": "MAGMA",
-      "description": "MAGMA is a tool for gene analysis and generalized gene-set analysis of GWAS data. It can be used to analyse both raw genotype data as well as summary SNP p-values from a previous  GWAS or meta-analysis.",
-      "url": "https://ctg.cncr.nl/software/magma",
-      "default": "1.07bb-GCC-8.3.0",
-      "eras": [
-        "legacy"
-      ],
-      "versions": [
-        {
-          "version": "1.07bb-GCC-8.3.0",
-          "full": "MAGMA/1.07bb-GCC-8.3.0",
-          "default": true,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/MAGMA/1.07bb-GCC-8.3.0"
-        }
-      ],
-      "n_versions": 1
     },
     {
       "name": "make",
@@ -26769,15 +26776,15 @@
           "version": "6.7-GCCcore-10.2.0",
           "full": "makeinfo/6.7-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/makeinfo/6.7-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/makeinfo/6.7-GCCcore-10.2.0"
         },
         {
           "version": "6.7-GCCcore-10.2.0",
           "full": "makeinfo/6.7-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/makeinfo/6.7-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/makeinfo/6.7-GCCcore-10.2.0"
         },
         {
           "version": "6.7-GCCcore-10.3.0-minimal",
@@ -26848,15 +26855,15 @@
           "version": "1.1.2-GCCcore-9.3.0",
           "full": "Mako/1.1.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Mako/1.1.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Mako/1.1.2-GCCcore-9.3.0"
         },
         {
           "version": "1.1.2-GCCcore-9.3.0",
           "full": "Mako/1.1.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Mako/1.1.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Mako/1.1.2-GCCcore-9.3.0"
         },
         {
           "version": "1.1.3-GCCcore-10.2.0",
@@ -27317,15 +27324,15 @@
           "version": "3.2.1-foss-2020a-Python-3.8.2",
           "full": "matplotlib/3.2.1-foss-2020a-Python-3.8.2",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/matplotlib/3.2.1-foss-2020a-Python-3.8.2"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/matplotlib/3.2.1-foss-2020a-Python-3.8.2"
         },
         {
           "version": "3.2.1-foss-2020a-Python-3.8.2",
           "full": "matplotlib/3.2.1-foss-2020a-Python-3.8.2",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/matplotlib/3.2.1-foss-2020a-Python-3.8.2"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/matplotlib/3.2.1-foss-2020a-Python-3.8.2"
         },
         {
           "version": "3.2.1-intel-2020a-Python-3.8.2",
@@ -27721,15 +27728,15 @@
           "version": "20.0.2-GCCcore-9.3.0",
           "full": "Mesa/20.0.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Mesa/20.0.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Mesa/20.0.2-GCCcore-9.3.0"
         },
         {
           "version": "20.0.2-GCCcore-9.3.0",
           "full": "Mesa/20.0.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Mesa/20.0.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Mesa/20.0.2-GCCcore-9.3.0"
         },
         {
           "version": "20.2.1-GCCcore-10.2.0",
@@ -27945,25 +27952,6 @@
       "n_versions": 2
     },
     {
-      "name": "METAL",
-      "description": "METAL is a tool for meta-analysis genomewide association  scans. METAL can combine either (a) test statistics and standard errors  or (b) p-values across studies (taking sample size and direction of effect  into account). METAL analysis is a convenient alternative to a direct  analysis of merged data from multiple studies. It is especially appropriate  when data from the individual studies cannot be analyzed together because  of differences in ethnicity, phenotype distribution, gender or constraints  in sharing of individual level data imposed. Meta-analysis results in little  or no loss of efficiency compared to analysis of a combined dataset including  data from all individual studies.",
-      "url": "https://csg.sph.umich.edu/abecasis/METAL",
-      "default": "2011-03-25-GCCcore-12.3.0",
-      "eras": [
-        "2023a"
-      ],
-      "versions": [
-        {
-          "version": "2011-03-25-GCCcore-12.3.0",
-          "full": "METAL/2011-03-25-GCCcore-12.3.0",
-          "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/METAL/2011-03-25-GCCcore-12.3.0"
-        }
-      ],
-      "n_versions": 1
-    },
-    {
       "name": "Metal",
       "description": "Metal - Meta Analysis Helper. The METAL software is designed to facilitate meta-analysis of large  datasets (such as several whole genome scans) in a convenient, rapid and memory efficient manner.",
       "url": "http://csg.sph.umich.edu/abecasis/Metal/",
@@ -27978,6 +27966,25 @@
           "default": true,
           "era": "legacy",
           "path": "/apps/eb/skylake/modules/all/Metal/2011-03-25-foss-2016a"
+        }
+      ],
+      "n_versions": 1
+    },
+    {
+      "name": "METAL",
+      "description": "METAL is a tool for meta-analysis genomewide association  scans. METAL can combine either (a) test statistics and standard errors  or (b) p-values across studies (taking sample size and direction of effect  into account). METAL analysis is a convenient alternative to a direct  analysis of merged data from multiple studies. It is especially appropriate  when data from the individual studies cannot be analyzed together because  of differences in ethnicity, phenotype distribution, gender or constraints  in sharing of individual level data imposed. Meta-analysis results in little  or no loss of efficiency compared to analysis of a combined dataset including  data from all individual studies.",
+      "url": "https://csg.sph.umich.edu/abecasis/METAL",
+      "default": "2011-03-25-GCCcore-12.3.0",
+      "eras": [
+        "2023a"
+      ],
+      "versions": [
+        {
+          "version": "2011-03-25-GCCcore-12.3.0",
+          "full": "METAL/2011-03-25-GCCcore-12.3.0",
+          "default": true,
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/METAL/2011-03-25-GCCcore-12.3.0"
         }
       ],
       "n_versions": 1
@@ -28216,25 +28223,6 @@
       "n_versions": 1
     },
     {
-      "name": "Minimac4",
-      "description": "Minimac4 is a latest version in the series of genotype imputation software  - preceded by Minimac3 (2015), Minimac2 (2014), minimac (2012) and MaCH (2010).  Minimac4 is a lower memory and more computationally efficient implementation  of the original algorithms with comparable imputation quality.",
-      "url": "https://genome.sph.umich.edu/wiki/Minimac4",
-      "default": "4.1.6-GCC-12.3.0",
-      "eras": [
-        "2023a"
-      ],
-      "versions": [
-        {
-          "version": "4.1.6-GCC-12.3.0",
-          "full": "Minimac4/4.1.6-GCC-12.3.0",
-          "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/Minimac4/4.1.6-GCC-12.3.0"
-        }
-      ],
-      "n_versions": 1
-    },
-    {
       "name": "minimac4",
       "description": "Minimac4 is a lower memory and more computationally efficient implementation of the genotype imputation algorithms in minimac/mininac2/minimac3.",
       "url": "https://github.com/statgen/Minimac4",
@@ -28249,6 +28237,25 @@
           "default": true,
           "era": "legacy",
           "path": "/apps/kir/eb/skylake/modules/all/minimac4/4.1.6"
+        }
+      ],
+      "n_versions": 1
+    },
+    {
+      "name": "Minimac4",
+      "description": "Minimac4 is a latest version in the series of genotype imputation software  - preceded by Minimac3 (2015), Minimac2 (2014), minimac (2012) and MaCH (2010).  Minimac4 is a lower memory and more computationally efficient implementation  of the original algorithms with comparable imputation quality.",
+      "url": "https://genome.sph.umich.edu/wiki/Minimac4",
+      "default": "4.1.6-GCC-12.3.0",
+      "eras": [
+        "2023a"
+      ],
+      "versions": [
+        {
+          "version": "4.1.6-GCC-12.3.0",
+          "full": "Minimac4/4.1.6-GCC-12.3.0",
+          "default": true,
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/Minimac4/4.1.6-GCC-12.3.0"
         }
       ],
       "n_versions": 1
@@ -29170,15 +29177,15 @@
           "version": "1.14-foss-2022b",
           "full": "MultiQC/1.14-foss-2022b",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/MultiQC/1.14-foss-2022b"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/MultiQC/1.14-foss-2022b"
         },
         {
           "version": "1.14-foss-2022b",
           "full": "MultiQC/1.14-foss-2022b",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/MultiQC/1.14-foss-2022b"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/MultiQC/1.14-foss-2022b"
         },
         {
           "version": "1.20-foss-2023a",
@@ -29301,15 +29308,15 @@
           "version": "5.1.0-GCCcore-12.2.0",
           "full": "MUSCLE/5.1.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/MUSCLE/5.1.0-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/MUSCLE/5.1.0-GCCcore-12.2.0"
         },
         {
           "version": "5.1.0-GCCcore-12.2.0",
           "full": "MUSCLE/5.1.0-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/MUSCLE/5.1.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/MUSCLE/5.1.0-GCCcore-12.2.0"
         },
         {
           "version": "5.1.0-GCCcore-12.3.0",
@@ -29507,15 +29514,15 @@
           "version": "2.14.02-GCCcore-9.3.0",
           "full": "NASM/2.14.02-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/NASM/2.14.02-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/NASM/2.14.02-GCCcore-9.3.0"
         },
         {
           "version": "2.14.02-GCCcore-9.3.0",
           "full": "NASM/2.14.02-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/NASM/2.14.02-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/NASM/2.14.02-GCCcore-9.3.0"
         },
         {
           "version": "2.15.05-GCCcore-10.2.0",
@@ -29651,15 +29658,15 @@
           "version": "3.0.5-gompi-2022b",
           "full": "ncbi-vdb/3.0.5-gompi-2022b",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/ncbi-vdb/3.0.5-gompi-2022b"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/ncbi-vdb/3.0.5-gompi-2022b"
         },
         {
           "version": "3.0.5-gompi-2022b",
           "full": "ncbi-vdb/3.0.5-gompi-2022b",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/ncbi-vdb/3.0.5-gompi-2022b"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/ncbi-vdb/3.0.5-gompi-2022b"
         },
         {
           "version": "3.0.10-gompi-2023a",
@@ -29863,15 +29870,15 @@
           "version": "6.2-GCCcore-9.3.0",
           "full": "ncurses/6.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/ncurses/6.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/ncurses/6.2-GCCcore-9.3.0"
         },
         {
           "version": "6.2-GCCcore-9.3.0",
           "full": "ncurses/6.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/ncurses/6.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/ncurses/6.2-GCCcore-9.3.0"
         },
         {
           "version": "6.2-GCCcore-10.2.0",
@@ -29933,15 +29940,22 @@
           "version": "6.3-GCCcore-12.2.0",
           "full": "ncurses/6.3-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/ncurses/6.3-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/ncurses/6.3-GCCcore-12.2.0"
         },
         {
           "version": "6.3-GCCcore-12.2.0",
           "full": "ncurses/6.3-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/ncurses/6.3-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/ncurses/6.3-GCCcore-12.2.0"
+        },
+        {
+          "version": "6.3",
+          "full": "ncurses/6.3",
+          "default": false,
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/ncurses/6.3"
         },
         {
           "version": "6.3",
@@ -29956,13 +29970,6 @@
           "default": false,
           "era": "2023a",
           "path": "/apps/eb/el8/2023a/skylake/modules/all/ncurses/6.3"
-        },
-        {
-          "version": "6.3",
-          "full": "ncurses/6.3",
-          "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/ncurses/6.3"
         },
         {
           "version": "6.4-GCCcore-12.3.0",
@@ -30698,15 +30705,15 @@
           "version": "1.10.0-GCCcore-9.3.0",
           "full": "Ninja/1.10.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Ninja/1.10.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Ninja/1.10.0-GCCcore-9.3.0"
         },
         {
           "version": "1.10.0-GCCcore-9.3.0",
           "full": "Ninja/1.10.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Ninja/1.10.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Ninja/1.10.0-GCCcore-9.3.0"
         },
         {
           "version": "1.10.1-GCCcore-10.2.0",
@@ -31381,15 +31388,15 @@
           "version": "2.0.16-GCCcore-12.2.0",
           "full": "numactl/2.0.16-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/numactl/2.0.16-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/numactl/2.0.16-GCCcore-12.2.0"
         },
         {
           "version": "2.0.16-GCCcore-12.2.0",
           "full": "numactl/2.0.16-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/numactl/2.0.16-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/numactl/2.0.16-GCCcore-12.2.0"
         },
         {
           "version": "2.0.16-GCCcore-12.3.0",
@@ -31727,15 +31734,15 @@
           "version": "6.4.8-CUDA-11.7.0",
           "full": "ont-guppy/6.4.8-CUDA-11.7.0",
           "default": true,
-          "era": "legacy",
-          "path": "/apps/eb/el8/common/modules/all/ont-guppy/6.4.8-CUDA-11.7.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/ont-guppy/6.4.8-CUDA-11.7.0"
         },
         {
           "version": "6.4.8-CUDA-11.7.0",
           "full": "ont-guppy/6.4.8-CUDA-11.7.0",
           "default": true,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/ont-guppy/6.4.8-CUDA-11.7.0"
+          "era": "legacy",
+          "path": "/apps/eb/el8/common/modules/all/ont-guppy/6.4.8-CUDA-11.7.0"
         }
       ],
       "n_versions": 5
@@ -31818,22 +31825,15 @@
           "version": "0.3.9-GCC-9.3.0",
           "full": "OpenBLAS/0.3.9-GCC-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/OpenBLAS/0.3.9-GCC-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/OpenBLAS/0.3.9-GCC-9.3.0"
         },
         {
           "version": "0.3.9-GCC-9.3.0",
           "full": "OpenBLAS/0.3.9-GCC-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/OpenBLAS/0.3.9-GCC-9.3.0"
-        },
-        {
-          "version": "0.3.12-GCC-10.2.0",
-          "full": "OpenBLAS/0.3.12-GCC-10.2.0",
-          "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/OpenBLAS/0.3.12-GCC-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/OpenBLAS/0.3.9-GCC-9.3.0"
         },
         {
           "version": "0.3.12-GCC-10.2.0",
@@ -31841,6 +31841,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/dev/skylake/modules/all/OpenBLAS/0.3.12-GCC-10.2.0"
+        },
+        {
+          "version": "0.3.12-GCC-10.2.0",
+          "full": "OpenBLAS/0.3.12-GCC-10.2.0",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/OpenBLAS/0.3.12-GCC-10.2.0"
         },
         {
           "version": "0.3.15-GCC-10.3.0",
@@ -31904,15 +31911,15 @@
           "version": "3.1.1-GCCcore-11.2.0",
           "full": "OpenEXR/3.1.1-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/OpenEXR/3.1.1-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/OpenEXR/3.1.1-GCCcore-11.2.0"
         },
         {
           "version": "3.1.1-GCCcore-11.2.0",
           "full": "OpenEXR/3.1.1-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/OpenEXR/3.1.1-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/OpenEXR/3.1.1-GCCcore-11.2.0"
         },
         {
           "version": "3.1.5-GCCcore-12.2.0",
@@ -32149,22 +32156,15 @@
           "version": "4.0.3-GCC-9.3.0",
           "full": "OpenMPI/4.0.3-GCC-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/OpenMPI/4.0.3-GCC-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/OpenMPI/4.0.3-GCC-9.3.0"
         },
         {
           "version": "4.0.3-GCC-9.3.0",
           "full": "OpenMPI/4.0.3-GCC-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/OpenMPI/4.0.3-GCC-9.3.0"
-        },
-        {
-          "version": "4.0.5-GCC-10.2.0",
-          "full": "OpenMPI/4.0.5-GCC-10.2.0",
-          "default": false,
           "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/OpenMPI/4.0.5-GCC-10.2.0"
+          "path": "/apps/eb/2020b/skylake/modules/all/OpenMPI/4.0.3-GCC-9.3.0"
         },
         {
           "version": "4.0.5-GCC-10.2.0",
@@ -32172,6 +32172,13 @@
           "default": false,
           "era": "legacy",
           "path": "/apps/eb/dev/skylake/modules/all/OpenMPI/4.0.5-GCC-10.2.0"
+        },
+        {
+          "version": "4.0.5-GCC-10.2.0",
+          "full": "OpenMPI/4.0.5-GCC-10.2.0",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/OpenMPI/4.0.5-GCC-10.2.0"
         },
         {
           "version": "4.0.5-gcccuda-2020b",
@@ -32475,13 +32482,6 @@
           "version": "1.1",
           "full": "OpenSSL/1.1",
           "default": false,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/OpenSSL/1.1"
-        },
-        {
-          "version": "1.1",
-          "full": "OpenSSL/1.1",
-          "default": false,
           "era": "2022b",
           "path": "/apps/eb/2022b/skylake/modules/all/OpenSSL/1.1"
         },
@@ -32491,6 +32491,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/OpenSSL/1.1"
+        },
+        {
+          "version": "1.1",
+          "full": "OpenSSL/1.1",
+          "default": false,
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/OpenSSL/1.1"
         },
         {
           "version": "1.1",
@@ -32768,14 +32775,14 @@
           "full": "Pandoc/2.5",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/Pandoc/2.5"
+          "path": "/apps/eb/dev/skylake/modules/all/Pandoc/2.5"
         },
         {
           "version": "2.5",
           "full": "Pandoc/2.5",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Pandoc/2.5"
+          "path": "/apps/eb/skylake/modules/all/Pandoc/2.5"
         },
         {
           "version": "2.13",
@@ -32853,15 +32860,15 @@
           "version": "1.48.8-GCCcore-11.2.0",
           "full": "Pango/1.48.8-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Pango/1.48.8-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/Pango/1.48.8-GCCcore-11.2.0"
         },
         {
           "version": "1.48.8-GCCcore-11.2.0",
           "full": "Pango/1.48.8-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/Pango/1.48.8-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Pango/1.48.8-GCCcore-11.2.0"
         },
         {
           "version": "1.50.7-GCCcore-11.3.0",
@@ -33462,15 +33469,15 @@
           "version": "5.30.2-GCCcore-9.3.0",
           "full": "Perl/5.30.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Perl/5.30.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.30.2-GCCcore-9.3.0"
         },
         {
           "version": "5.30.2-GCCcore-9.3.0",
           "full": "Perl/5.30.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.30.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Perl/5.30.2-GCCcore-9.3.0"
         },
         {
           "version": "5.32.0-GCCcore-10.2.0-minimal",
@@ -33483,15 +33490,15 @@
           "version": "5.32.0-GCCcore-10.2.0",
           "full": "Perl/5.32.0-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.32.0-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Perl/5.32.0-GCCcore-10.2.0"
         },
         {
           "version": "5.32.0-GCCcore-10.2.0",
           "full": "Perl/5.32.0-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Perl/5.32.0-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.32.0-GCCcore-10.2.0"
         },
         {
           "version": "5.32.1-GCCcore-10.3.0-minimal",
@@ -33539,15 +33546,15 @@
           "version": "5.36.0-GCCcore-12.2.0",
           "full": "Perl/5.36.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.36.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Perl/5.36.0-GCCcore-12.2.0"
         },
         {
           "version": "5.36.0-GCCcore-12.2.0",
           "full": "Perl/5.36.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Perl/5.36.0-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Perl/5.36.0-GCCcore-12.2.0"
         },
         {
           "version": "5.36.1-GCCcore-12.3.0",
@@ -34082,15 +34089,15 @@
           "version": "0.38.4-GCCcore-9.3.0",
           "full": "pixman/0.38.4-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/pixman/0.38.4-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/pixman/0.38.4-GCCcore-9.3.0"
         },
         {
           "version": "0.38.4-GCCcore-9.3.0",
           "full": "pixman/0.38.4-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/pixman/0.38.4-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/pixman/0.38.4-GCCcore-9.3.0"
         },
         {
           "version": "0.40.0-GCCcore-10.2.0",
@@ -34180,22 +34187,15 @@
           "version": "0.29.2-GCCcore-9.3.0",
           "full": "pkg-config/0.29.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/pkg-config/0.29.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/pkg-config/0.29.2-GCCcore-9.3.0"
         },
         {
           "version": "0.29.2-GCCcore-9.3.0",
           "full": "pkg-config/0.29.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/pkg-config/0.29.2-GCCcore-9.3.0"
-        },
-        {
-          "version": "0.29.2-GCCcore-10.2.0",
-          "full": "pkg-config/0.29.2-GCCcore-10.2.0",
-          "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/pkg-config/0.29.2-GCCcore-9.3.0"
         },
         {
           "version": "0.29.2-GCCcore-10.2.0",
@@ -34205,11 +34205,11 @@
           "path": "/apps/eb/2020b/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.2.0"
         },
         {
-          "version": "0.29.2-GCCcore-10.3.0",
-          "full": "pkg-config/0.29.2-GCCcore-10.3.0",
+          "version": "0.29.2-GCCcore-10.2.0",
+          "full": "pkg-config/0.29.2-GCCcore-10.2.0",
           "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.3.0"
+          "path": "/apps/eb/dev/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.2.0"
         },
         {
           "version": "0.29.2-GCCcore-10.3.0",
@@ -34217,6 +34217,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.3.0"
+        },
+        {
+          "version": "0.29.2-GCCcore-10.3.0",
+          "full": "pkg-config/0.29.2-GCCcore-10.3.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/pkg-config/0.29.2-GCCcore-10.3.0"
         },
         {
           "version": "0.29.2-GCCcore-11.2.0",
@@ -34294,20 +34301,6 @@
           "version": "1.8.0",
           "full": "pkgconf/1.8.0",
           "default": false,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/pkgconf/1.8.0"
-        },
-        {
-          "version": "1.8.0",
-          "full": "pkgconf/1.8.0",
-          "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/pkgconf/1.8.0"
-        },
-        {
-          "version": "1.8.0",
-          "full": "pkgconf/1.8.0",
-          "default": false,
           "era": "legacy",
           "path": "/apps/eb/el7/common/modules/all/pkgconf/1.8.0"
         },
@@ -34319,11 +34312,18 @@
           "path": "/apps/eb/dev/skylake/modules/all/pkgconf/1.8.0"
         },
         {
-          "version": "1.9.3-GCCcore-12.2.0",
-          "full": "pkgconf/1.9.3-GCCcore-12.2.0",
+          "version": "1.8.0",
+          "full": "pkgconf/1.8.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/pkgconf/1.9.3-GCCcore-12.2.0"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/pkgconf/1.8.0"
+        },
+        {
+          "version": "1.8.0",
+          "full": "pkgconf/1.8.0",
+          "default": false,
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/pkgconf/1.8.0"
         },
         {
           "version": "1.9.3-GCCcore-12.2.0",
@@ -34331,6 +34331,13 @@
           "default": false,
           "era": "2022b",
           "path": "/apps/eb/2022b/skylake/modules/all/pkgconf/1.9.3-GCCcore-12.2.0"
+        },
+        {
+          "version": "1.9.3-GCCcore-12.2.0",
+          "full": "pkgconf/1.9.3-GCCcore-12.2.0",
+          "default": false,
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/pkgconf/1.9.3-GCCcore-12.2.0"
         },
         {
           "version": "1.9.5-GCCcore-12.3.0",
@@ -34421,15 +34428,15 @@
           "version": "1.5.5-GCCcore-12.2.0-python",
           "full": "pkgconfig/1.5.5-GCCcore-12.2.0-python",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/pkgconfig/1.5.5-GCCcore-12.2.0-python"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/pkgconfig/1.5.5-GCCcore-12.2.0-python"
         },
         {
           "version": "1.5.5-GCCcore-12.2.0-python",
           "full": "pkgconfig/1.5.5-GCCcore-12.2.0-python",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/pkgconfig/1.5.5-GCCcore-12.2.0-python"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/pkgconfig/1.5.5-GCCcore-12.2.0-python"
         },
         {
           "version": "1.5.5-GCCcore-12.3.0-python",
@@ -34475,15 +34482,15 @@
           "version": "1.9b_6.21-x86_64",
           "full": "PLINK/1.9b_6.21-x86_64",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/PLINK/1.9b_6.21-x86_64"
+          "era": "legacy",
+          "path": "/apps/eb/el8/common/modules/all/PLINK/1.9b_6.21-x86_64"
         },
         {
           "version": "1.9b_6.21-x86_64",
           "full": "PLINK/1.9b_6.21-x86_64",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/el8/common/modules/all/PLINK/1.9b_6.21-x86_64"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/PLINK/1.9b_6.21-x86_64"
         },
         {
           "version": "2.00a2.3_x86_64",
@@ -35048,15 +35055,15 @@
           "version": "1.1.alpha19",
           "full": "pplacer/1.1.alpha19",
           "default": true,
-          "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/pplacer/1.1.alpha19"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/pplacer/1.1.alpha19"
         },
         {
           "version": "1.1.alpha19",
           "full": "pplacer/1.1.alpha19",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/pplacer/1.1.alpha19"
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/pplacer/1.1.alpha19"
         }
       ],
       "n_versions": 2
@@ -36879,15 +36886,15 @@
           "version": "3.8.2-GCCcore-9.3.0",
           "full": "Python/3.8.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Python/3.8.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Python/3.8.2-GCCcore-9.3.0"
         },
         {
           "version": "3.8.2-GCCcore-9.3.0",
           "full": "Python/3.8.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Python/3.8.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Python/3.8.2-GCCcore-9.3.0"
         },
         {
           "version": "3.8.6-GCCcore-10.2.0",
@@ -36949,22 +36956,15 @@
           "version": "3.10.8-GCCcore-12.2.0-bare",
           "full": "Python/3.10.8-GCCcore-12.2.0-bare",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0-bare"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0-bare"
         },
         {
           "version": "3.10.8-GCCcore-12.2.0-bare",
           "full": "Python/3.10.8-GCCcore-12.2.0-bare",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0-bare"
-        },
-        {
-          "version": "3.10.8-GCCcore-12.2.0",
-          "full": "Python/3.10.8-GCCcore-12.2.0",
-          "default": false,
           "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0"
+          "path": "/apps/eb/2022b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0-bare"
         },
         {
           "version": "3.10.8-GCCcore-12.2.0",
@@ -36972,6 +36972,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0"
+        },
+        {
+          "version": "3.10.8-GCCcore-12.2.0",
+          "full": "Python/3.10.8-GCCcore-12.2.0",
+          "default": false,
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Python/3.10.8-GCCcore-12.2.0"
         },
         {
           "version": "3.10.8-GCCcore-12.3.0",
@@ -37093,15 +37100,15 @@
           "version": "1.1.0-GCCcore-12.2.0",
           "full": "python-isal/1.1.0-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/python-isal/1.1.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/python-isal/1.1.0-GCCcore-12.2.0"
         },
         {
           "version": "1.1.0-GCCcore-12.2.0",
           "full": "python-isal/1.1.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/python-isal/1.1.0-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/python-isal/1.1.0-GCCcore-12.2.0"
         },
         {
           "version": "1.1.0-GCCcore-12.3.0",
@@ -39550,15 +39557,15 @@
           "version": "1.65.0-GCCcore-12.2.0",
           "full": "Rust/1.65.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Rust/1.65.0-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Rust/1.65.0-GCCcore-12.2.0"
         },
         {
           "version": "1.65.0-GCCcore-12.2.0",
           "full": "Rust/1.65.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Rust/1.65.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Rust/1.65.0-GCCcore-12.2.0"
         },
         {
           "version": "1.70.0-GCCcore-12.3.0",
@@ -39981,15 +39988,15 @@
           "version": "1.17-GCC-12.2.0",
           "full": "SAMtools/1.17-GCC-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/SAMtools/1.17-GCC-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/SAMtools/1.17-GCC-12.2.0"
         },
         {
           "version": "1.17-GCC-12.2.0",
           "full": "SAMtools/1.17-GCC-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/SAMtools/1.17-GCC-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/SAMtools/1.17-GCC-12.2.0"
         },
         {
           "version": "1.18-GCC-12.3.0",
@@ -40174,15 +40181,15 @@
           "version": "2.1.0-gompi-2020a",
           "full": "ScaLAPACK/2.1.0-gompi-2020a",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/ScaLAPACK/2.1.0-gompi-2020a"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/ScaLAPACK/2.1.0-gompi-2020a"
         },
         {
           "version": "2.1.0-gompi-2020a",
           "full": "ScaLAPACK/2.1.0-gompi-2020a",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/ScaLAPACK/2.1.0-gompi-2020a"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/ScaLAPACK/2.1.0-gompi-2020a"
         },
         {
           "version": "2.1.0-gompi-2020b",
@@ -42370,15 +42377,15 @@
           "version": "3.31.1-GCCcore-9.3.0",
           "full": "SQLite/3.31.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/SQLite/3.31.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/SQLite/3.31.1-GCCcore-9.3.0"
         },
         {
           "version": "3.31.1-GCCcore-9.3.0",
           "full": "SQLite/3.31.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/SQLite/3.31.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/SQLite/3.31.1-GCCcore-9.3.0"
         },
         {
           "version": "3.33.0-GCCcore-10.2.0",
@@ -42419,15 +42426,15 @@
           "version": "3.39.4-GCCcore-12.2.0",
           "full": "SQLite/3.39.4-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/SQLite/3.39.4-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/SQLite/3.39.4-GCCcore-12.2.0"
         },
         {
           "version": "3.39.4-GCCcore-12.2.0",
           "full": "SQLite/3.39.4-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/SQLite/3.39.4-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/SQLite/3.39.4-GCCcore-12.2.0"
         },
         {
           "version": "3.42.0-GCCcore-12.3.0",
@@ -43117,15 +43124,15 @@
           "version": "4.0.1-GCCcore-9.3.0",
           "full": "SWIG/4.0.1-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/SWIG/4.0.1-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/SWIG/4.0.1-GCCcore-9.3.0"
         },
         {
           "version": "4.0.1-GCCcore-9.3.0",
           "full": "SWIG/4.0.1-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/SWIG/4.0.1-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/SWIG/4.0.1-GCCcore-9.3.0"
         },
         {
           "version": "4.0.2-GCCcore-10.2.0",
@@ -43145,15 +43152,15 @@
           "version": "4.0.2-GCCcore-11.2.0",
           "full": "SWIG/4.0.2-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/SWIG/4.0.2-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/SWIG/4.0.2-GCCcore-11.2.0"
         },
         {
           "version": "4.0.2-GCCcore-11.2.0",
           "full": "SWIG/4.0.2-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/SWIG/4.0.2-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/SWIG/4.0.2-GCCcore-11.2.0"
         },
         {
           "version": "4.0.2-GCCcore-11.3.0",
@@ -43535,15 +43542,15 @@
           "version": "2021.10.0-GCCcore-12.2.0",
           "full": "tbb/2021.10.0-GCCcore-12.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/tbb/2021.10.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/tbb/2021.10.0-GCCcore-12.2.0"
         },
         {
           "version": "2021.10.0-GCCcore-12.2.0",
           "full": "tbb/2021.10.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/tbb/2021.10.0-GCCcore-12.2.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/tbb/2021.10.0-GCCcore-12.2.0"
         },
         {
           "version": "2021.11.0-GCCcore-12.3.0",
@@ -43703,15 +43710,15 @@
           "version": "8.6.12-GCCcore-12.2.0",
           "full": "Tcl/8.6.12-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Tcl/8.6.12-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/Tcl/8.6.12-GCCcore-12.2.0"
         },
         {
           "version": "8.6.12-GCCcore-12.2.0",
           "full": "Tcl/8.6.12-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/Tcl/8.6.12-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Tcl/8.6.12-GCCcore-12.2.0"
         },
         {
           "version": "8.6.13-GCCcore-12.3.0",
@@ -44125,15 +44132,15 @@
           "version": "8.6.10-GCCcore-9.3.0",
           "full": "Tk/8.6.10-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Tk/8.6.10-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Tk/8.6.10-GCCcore-9.3.0"
         },
         {
           "version": "8.6.10-GCCcore-9.3.0",
           "full": "Tk/8.6.10-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Tk/8.6.10-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Tk/8.6.10-GCCcore-9.3.0"
         },
         {
           "version": "8.6.10-GCCcore-10.2.0",
@@ -44245,15 +44252,15 @@
           "version": "3.8.2-GCCcore-9.3.0",
           "full": "Tkinter/3.8.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Tkinter/3.8.2-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Tkinter/3.8.2-GCCcore-9.3.0"
         },
         {
           "version": "3.8.2-GCCcore-9.3.0",
           "full": "Tkinter/3.8.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Tkinter/3.8.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Tkinter/3.8.2-GCCcore-9.3.0"
         },
         {
           "version": "3.9.5-GCCcore-10.3.0",
@@ -44971,15 +44978,15 @@
           "version": "1.8.0-GCCcore-9.3.0",
           "full": "UCX/1.8.0-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/UCX/1.8.0-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/UCX/1.8.0-GCCcore-9.3.0"
         },
         {
           "version": "1.8.0-GCCcore-9.3.0",
           "full": "UCX/1.8.0-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/UCX/1.8.0-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/UCX/1.8.0-GCCcore-9.3.0"
         },
         {
           "version": "1.9.0-GCCcore-10.2.0-CUDA-11.1.1",
@@ -44992,15 +44999,15 @@
           "version": "1.9.0-GCCcore-10.2.0",
           "full": "UCX/1.9.0-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/UCX/1.9.0-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/UCX/1.9.0-GCCcore-10.2.0"
         },
         {
           "version": "1.9.0-GCCcore-10.2.0",
           "full": "UCX/1.9.0-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/UCX/1.9.0-GCCcore-10.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/UCX/1.9.0-GCCcore-10.2.0"
         },
         {
           "version": "1.10.0-GCCcore-10.3.0",
@@ -45424,15 +45431,15 @@
           "version": "6.0-GCCcore-12.2.0",
           "full": "UnZip/6.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/UnZip/6.0-GCCcore-12.2.0"
+          "era": "2022b",
+          "path": "/apps/eb/2022b/skylake/modules/all/UnZip/6.0-GCCcore-12.2.0"
         },
         {
           "version": "6.0-GCCcore-12.2.0",
           "full": "UnZip/6.0-GCCcore-12.2.0",
           "default": false,
-          "era": "2022b",
-          "path": "/apps/eb/2022b/skylake/modules/all/UnZip/6.0-GCCcore-12.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/UnZip/6.0-GCCcore-12.2.0"
         },
         {
           "version": "6.0-GCCcore-12.3.0",
@@ -45566,15 +45573,15 @@
           "version": "2.35-GCCcore-9.3.0",
           "full": "util-linux/2.35-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/util-linux/2.35-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/util-linux/2.35-GCCcore-9.3.0"
         },
         {
           "version": "2.35-GCCcore-9.3.0",
           "full": "util-linux/2.35-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/util-linux/2.35-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/util-linux/2.35-GCCcore-9.3.0"
         },
         {
           "version": "2.36-GCCcore-10.2.0",
@@ -46496,15 +46503,15 @@
           "version": "20200222-GCCcore-9.3.0",
           "full": "X11/20200222-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/X11/20200222-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/X11/20200222-GCCcore-9.3.0"
         },
         {
           "version": "20200222-GCCcore-9.3.0",
           "full": "X11/20200222-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/X11/20200222-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/X11/20200222-GCCcore-9.3.0"
         },
         {
           "version": "20201008-GCCcore-10.2.0",
@@ -46595,15 +46602,15 @@
           "version": "20210613-GCCcore-11.2.0",
           "full": "x264/20210613-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/x264/20210613-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/x264/20210613-GCCcore-11.2.0"
         },
         {
           "version": "20210613-GCCcore-11.2.0",
           "full": "x264/20210613-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/x264/20210613-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/x264/20210613-GCCcore-11.2.0"
         },
         {
           "version": "20220620-GCCcore-11.3.0",
@@ -46835,15 +46842,15 @@
           "version": "1.63-GCCcore-12.3.0",
           "full": "XML-Compile/1.63-GCCcore-12.3.0",
           "default": true,
-          "era": "legacy",
-          "path": "/apps/kir/eb/skylake/modules/all/XML-Compile/1.63-GCCcore-12.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/XML-Compile/1.63-GCCcore-12.3.0"
         },
         {
           "version": "1.63-GCCcore-12.3.0",
           "full": "XML-Compile/1.63-GCCcore-12.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/XML-Compile/1.63-GCCcore-12.3.0"
+          "era": "legacy",
+          "path": "/apps/kir/eb/skylake/modules/all/XML-Compile/1.63-GCCcore-12.3.0.lua"
         }
       ],
       "n_versions": 3
@@ -47019,22 +47026,15 @@
           "version": "1.19.2-GCCcore-9.3.0",
           "full": "xorg-macros/1.19.2-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/xorg-macros/1.19.2-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/xorg-macros/1.19.2-GCCcore-9.3.0"
         },
         {
           "version": "1.19.2-GCCcore-9.3.0",
           "full": "xorg-macros/1.19.2-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/xorg-macros/1.19.2-GCCcore-9.3.0"
-        },
-        {
-          "version": "1.19.2-GCCcore-10.2.0",
-          "full": "xorg-macros/1.19.2-GCCcore-10.2.0",
-          "default": false,
           "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/xorg-macros/1.19.2-GCCcore-10.2.0"
+          "path": "/apps/eb/dev/skylake/modules/all/xorg-macros/1.19.2-GCCcore-9.3.0"
         },
         {
           "version": "1.19.2-GCCcore-10.2.0",
@@ -47042,6 +47042,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/xorg-macros/1.19.2-GCCcore-10.2.0"
+        },
+        {
+          "version": "1.19.2-GCCcore-10.2.0",
+          "full": "xorg-macros/1.19.2-GCCcore-10.2.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/xorg-macros/1.19.2-GCCcore-10.2.0"
         },
         {
           "version": "1.19.3-GCCcore-10.3.0",
@@ -47700,15 +47707,15 @@
           "version": "3.0-GCCcore-11.2.0",
           "full": "Zip/3.0-GCCcore-11.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/Zip/3.0-GCCcore-11.2.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/Zip/3.0-GCCcore-11.2.0"
         },
         {
           "version": "3.0-GCCcore-11.2.0",
           "full": "Zip/3.0-GCCcore-11.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/Zip/3.0-GCCcore-11.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/Zip/3.0-GCCcore-11.2.0"
         },
         {
           "version": "3.0-GCCcore-11.3.0",
@@ -47835,22 +47842,15 @@
           "version": "1.2.11-GCCcore-10.2.0",
           "full": "zlib/1.2.11-GCCcore-10.2.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/zlib/1.2.11-GCCcore-10.2.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/zlib/1.2.11-GCCcore-10.2.0"
         },
         {
           "version": "1.2.11-GCCcore-10.2.0",
           "full": "zlib/1.2.11-GCCcore-10.2.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/zlib/1.2.11-GCCcore-10.2.0"
-        },
-        {
-          "version": "1.2.11-GCCcore-10.3.0",
-          "full": "zlib/1.2.11-GCCcore-10.3.0",
-          "default": false,
           "era": "legacy",
-          "path": "/apps/eb/skylake/modules/all/zlib/1.2.11-GCCcore-10.3.0"
+          "path": "/apps/eb/dev/skylake/modules/all/zlib/1.2.11-GCCcore-10.2.0"
         },
         {
           "version": "1.2.11-GCCcore-10.3.0",
@@ -47858,6 +47858,13 @@
           "default": false,
           "era": "2020b",
           "path": "/apps/eb/2020b/skylake/modules/all/zlib/1.2.11-GCCcore-10.3.0"
+        },
+        {
+          "version": "1.2.11-GCCcore-10.3.0",
+          "full": "zlib/1.2.11-GCCcore-10.3.0",
+          "default": false,
+          "era": "legacy",
+          "path": "/apps/eb/skylake/modules/all/zlib/1.2.11-GCCcore-10.3.0"
         },
         {
           "version": "1.2.11-GCCcore-11.2.0",
@@ -47967,15 +47974,15 @@
           "version": "2.2.5-GCCcore-14.3.0",
           "full": "zlib-ng/2.2.5-GCCcore-14.3.0",
           "default": true,
-          "era": "2025b",
-          "path": "/apps/eb/el8/2025b/skylake/modules/all/zlib-ng/2.2.5-GCCcore-14.3.0.lua"
+          "era": "2023a",
+          "path": "/apps/eb/el8/2023a/skylake/modules/all/zlib-ng/2.2.5-GCCcore-14.3.0"
         },
         {
           "version": "2.2.5-GCCcore-14.3.0",
           "full": "zlib-ng/2.2.5-GCCcore-14.3.0",
           "default": true,
-          "era": "2023a",
-          "path": "/apps/eb/el8/2023a/skylake/modules/all/zlib-ng/2.2.5-GCCcore-14.3.0"
+          "era": "2025b",
+          "path": "/apps/eb/el8/2025b/skylake/modules/all/zlib-ng/2.2.5-GCCcore-14.3.0.lua"
         }
       ],
       "n_versions": 3
@@ -48018,15 +48025,15 @@
           "version": "1.4.4-GCCcore-9.3.0",
           "full": "zstd/1.4.4-GCCcore-9.3.0",
           "default": false,
-          "era": "legacy",
-          "path": "/apps/eb/dev/skylake/modules/all/zstd/1.4.4-GCCcore-9.3.0"
+          "era": "2020b",
+          "path": "/apps/eb/2020b/skylake/modules/all/zstd/1.4.4-GCCcore-9.3.0"
         },
         {
           "version": "1.4.4-GCCcore-9.3.0",
           "full": "zstd/1.4.4-GCCcore-9.3.0",
           "default": false,
-          "era": "2020b",
-          "path": "/apps/eb/2020b/skylake/modules/all/zstd/1.4.4-GCCcore-9.3.0"
+          "era": "legacy",
+          "path": "/apps/eb/dev/skylake/modules/all/zstd/1.4.4-GCCcore-9.3.0"
         },
         {
           "version": "1.4.5-GCCcore-10.2.0",
